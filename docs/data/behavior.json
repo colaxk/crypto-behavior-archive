@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T06:40:10+08:00",
-  "latest_date": "2026-11-14",
+  "generated_at": "2026-12-07T06:44:19+08:00",
+  "latest_date": "2026-12-07",
   "score_labels": {
     "valuation": "估值评分",
     "trend": "趋势评分",
@@ -12,372 +12,359 @@
     "composite": "综合评分"
   },
   "latest": {
-    "date": "2026-11-14",
+    "date": "2026-12-07",
     "assets": {
       "BTC": {
         "asset": "BTC",
-        "timestamp": "2026-11-14T05:54:44+08:00",
-        "date": "2026-11-14",
+        "timestamp": "2026-12-07T06:44:13+08:00",
+        "date": "2026-12-07",
         "phase": "下降趋势",
-        "summary": "杠杆释放，综合评分 40 /100。",
-        "biggest_change": "BTC 成交量变化 88.64%，换手强度出现变化。",
-        "scores": {
-          "valuation": 77,
-          "trend": 1,
-          "whale_behavior": 20,
-          "capital_quality": 29,
-          "leverage_health": 71,
-          "retail_sentiment": 65,
-          "tokenomics": 52,
-          "composite": 40
-        },
-        "score_stars": {
-          "valuation": "★★★★☆",
-          "trend": "★☆☆☆☆",
-          "whale_behavior": "★☆☆☆☆",
-          "capital_quality": "★☆☆☆☆",
-          "leverage_health": "★★★★☆",
-          "retail_sentiment": "★★★☆☆",
-          "tokenomics": "★★★☆☆",
-          "composite": "★★☆☆☆"
-        },
-        "tags": [
-          "趋势延续",
-          "放量下跌",
-          "OI减少",
-          "OI暴减",
-          "Funding降低",
-          "杠杆释放",
-          "散户偏多",
-          "合约成交放大"
-        ],
-        "evidence": {
-          "trend": [
-            "24h涨跌幅: -4.407%。",
-            "相对上一条快照价格变化: -15.83%。",
-            "行为标签: 趋势延续。"
-          ],
-          "whale_behavior": [
-            "OI变化: -13.28%。",
-            "CVD相对上一条快照变化: -14.08K。",
-            "行为标签: OI减少、OI暴减。"
-          ],
-          "capital_quality": [
-            "24h成交量: 2.02B。",
-            "成交量相对上一条快照变化: 88.64%。",
-            "现货成交占总成交估算: 9.485%。"
-          ],
-          "leverage": [
-            "Funding Rate: 0.007518%。",
-            "Funding相对上一条快照变化: -0.002482pct。",
-            "强平总额缺失。",
-            "合约成交量相对上一条快照变化: 86.46%。",
-            "行为标签: OI减少、Funding降低、杠杆释放。"
-          ],
-          "retail": [
-            "多空比: 3.105。",
-            "行为标签: 散户偏多。"
-          ],
-          "tokenomics": [
-            "供应结构数据尚未接入，Tokenomics暂按中性处理。"
-          ],
-          "relative_strength": [
-            "缺少同日BTC/ETH参照或强弱差异不足，暂不输出相对强弱标签。"
-          ]
-        },
-        "confidence": {
-          "level": "低",
-          "support": [
-            "OI -13.28%，杠杆仓位明显释放。",
-            "Funding 0.007518%，费率未明显过热。",
-            "行为标签触发：杠杆释放。"
-          ],
-          "against": [
-            "成交量 88.64%，波动仍有放大迹象。",
-            "合约成交量 86.46%，杠杆活跃度仍高。",
-            "多空比 3.105，散户偏多拥挤。",
-            "主力行为评分 20/100，持续吸筹未确认。",
-            "资金质量评分 29/100，资金流入质量偏弱。"
-          ],
-          "conclusion": "证据不足"
-        },
-        "drivers": [
-          {
-            "name": "成交量变化",
-            "weight": 5,
-            "stars": "★★★★★",
-            "direction": "反对",
-            "reason": "成交量变化 88.64%。"
-          },
-          {
-            "name": "OI变化",
-            "weight": 5,
-            "stars": "★★★★★",
-            "direction": "支持",
-            "reason": "OI变化 -13.28%，当前阶段 下降趋势。"
-          },
-          {
-            "name": "合约活跃度",
-            "weight": 5,
-            "stars": "★★★★★",
-            "direction": "反对",
-            "reason": "合约成交量变化 86.46%。"
-          },
-          {
-            "name": "多空比",
-            "weight": 5,
-            "stars": "★★★★★",
-            "direction": "反对",
-            "reason": "多空比 3.105。"
-          },
-          {
-            "name": "趋势健康",
-            "weight": 5,
-            "stars": "★★★★★",
-            "direction": "反对",
-            "reason": "趋势健康 1/100。"
-          },
-          {
-            "name": "主力评分",
-            "weight": 4,
-            "stars": "★★★★☆",
-            "direction": "反对",
-            "reason": "主力评分 20/100。"
-          },
-          {
-            "name": "资金质量",
-            "weight": 4,
-            "stars": "★★★★☆",
-            "direction": "反对",
-            "reason": "资金质量 29/100。"
-          }
-        ],
-        "raw_refs": {
-          "price": 68408.0,
-          "change_24h": -4.407,
-          "oi": 47050132652.019,
-          "oi_delta": -13.2796,
-          "funding_rate": 0.007517801135,
-          "volume_24h": 2016759338.5374398,
-          "volume_delta": 88.6358,
-          "cvd": -14390.798,
-          "cvd_delta": -14080.611,
-          "long_short_ratio": 3.1051
-        }
-      },
-      "ETH": {
-        "asset": "ETH",
-        "timestamp": "2026-11-14T05:54:48+08:00",
-        "date": "2026-11-14",
-        "phase": "下降趋势",
-        "summary": "杠杆释放，综合评分 39 /100。",
-        "biggest_change": "ETH 成交量变化 77.23%，换手强度出现变化。",
-        "scores": {
-          "valuation": 80,
-          "trend": 0,
-          "whale_behavior": 18,
-          "capital_quality": 27,
-          "leverage_health": 65,
-          "retail_sentiment": 65,
-          "tokenomics": 52,
-          "composite": 39
-        },
-        "score_stars": {
-          "valuation": "★★★★☆",
-          "trend": "★☆☆☆☆",
-          "whale_behavior": "★☆☆☆☆",
-          "capital_quality": "★☆☆☆☆",
-          "leverage_health": "★★★☆☆",
-          "retail_sentiment": "★★★☆☆",
-          "tokenomics": "★★★☆☆",
-          "composite": "★★☆☆☆"
-        },
-        "tags": [
-          "趋势延续",
-          "放量下跌",
-          "OI减少",
-          "OI暴减",
-          "Funding降低",
-          "杠杆释放",
-          "散户偏多",
-          "合约成交放大"
-        ],
-        "evidence": {
-          "trend": [
-            "24h涨跌幅: -4.398%。",
-            "相对上一条快照价格变化: -18.21%。",
-            "行为标签: 趋势延续。"
-          ],
-          "whale_behavior": [
-            "OI变化: -21.85%。",
-            "CVD相对上一条快照变化: -109.90K。",
-            "行为标签: OI减少、OI暴减。"
-          ],
-          "capital_quality": [
-            "24h成交量: 722.25M。",
-            "成交量相对上一条快照变化: 77.23%。",
-            "现货成交占总成交估算: 6.066%。"
-          ],
-          "leverage": [
-            "Funding Rate: 0.001663%。",
-            "Funding相对上一条快照变化: -0.008337pct。",
-            "强平总额缺失。",
-            "合约成交量相对上一条快照变化: 67.73%。",
-            "行为标签: OI减少、Funding降低、杠杆释放。"
-          ],
-          "retail": [
-            "多空比: 3.719。",
-            "行为标签: 散户偏多。"
-          ],
-          "tokenomics": [
-            "供应结构数据尚未接入，Tokenomics暂按中性处理。"
-          ],
-          "relative_strength": [
-            "缺少同日BTC/ETH参照或强弱差异不足，暂不输出相对强弱标签。"
-          ]
-        },
-        "confidence": {
-          "level": "低",
-          "support": [
-            "OI -21.85%，杠杆仓位明显释放。",
-            "Funding 0.001663%，费率未明显过热。",
-            "行为标签触发：杠杆释放。"
-          ],
-          "against": [
-            "成交量 77.23%，波动仍有放大迹象。",
-            "合约成交量 67.73%，杠杆活跃度仍高。",
-            "多空比 3.719，散户偏多拥挤。",
-            "主力行为评分 18/100，持续吸筹未确认。",
-            "资金质量评分 27/100，资金流入质量偏弱。"
-          ],
-          "conclusion": "证据不足"
-        },
-        "drivers": [
-          {
-            "name": "成交量变化",
-            "weight": 5,
-            "stars": "★★★★★",
-            "direction": "反对",
-            "reason": "成交量变化 77.23%。"
-          },
-          {
-            "name": "OI变化",
-            "weight": 5,
-            "stars": "★★★★★",
-            "direction": "支持",
-            "reason": "OI变化 -21.85%，当前阶段 下降趋势。"
-          },
-          {
-            "name": "合约活跃度",
-            "weight": 5,
-            "stars": "★★★★★",
-            "direction": "反对",
-            "reason": "合约成交量变化 67.73%。"
-          },
-          {
-            "name": "多空比",
-            "weight": 5,
-            "stars": "★★★★★",
-            "direction": "反对",
-            "reason": "多空比 3.719。"
-          },
-          {
-            "name": "趋势健康",
-            "weight": 5,
-            "stars": "★★★★★",
-            "direction": "反对",
-            "reason": "趋势健康 0/100。"
-          },
-          {
-            "name": "主力评分",
-            "weight": 4,
-            "stars": "★★★★☆",
-            "direction": "反对",
-            "reason": "主力评分 18/100。"
-          },
-          {
-            "name": "资金质量",
-            "weight": 4,
-            "stars": "★★★★☆",
-            "direction": "反对",
-            "reason": "资金质量 27/100。"
-          }
-        ],
-        "raw_refs": {
-          "price": 1930.06,
-          "change_24h": -4.398,
-          "oi": 23349528880.7043,
-          "oi_delta": -21.8486,
-          "funding_rate": 0.001662996896,
-          "volume_24h": 722249772.935008,
-          "volume_delta": 77.2345,
-          "cvd": -84330.69,
-          "cvd_delta": -109895.215,
-          "long_short_ratio": 3.7192
-        }
-      },
-      "WLD": {
-        "asset": "WLD",
-        "timestamp": "2026-11-14T05:54:51+08:00",
-        "date": "2026-11-14",
-        "phase": "等待确认",
-        "summary": "杠杆释放、空头衰减，综合评分 39 /100。",
-        "biggest_change": "WLD 成交量变化 -50.89%，换手强度出现变化。",
+        "summary": "趋势转强、杠杆释放，综合评分 52 /100。",
+        "biggest_change": "BTC OI变化 -24.08%，新增仓位状态发生变化。",
         "scores": {
           "valuation": 95,
-          "trend": 0,
-          "whale_behavior": 18,
-          "capital_quality": 29,
-          "leverage_health": 54,
-          "retail_sentiment": 71,
-          "tokenomics": 44,
-          "composite": 39
+          "trend": 16,
+          "whale_behavior": 48,
+          "capital_quality": 49,
+          "leverage_health": 62,
+          "retail_sentiment": 65,
+          "tokenomics": 52,
+          "composite": 52
         },
         "score_stars": {
           "valuation": "★★★★★",
           "trend": "★☆☆☆☆",
-          "whale_behavior": "★☆☆☆☆",
-          "capital_quality": "★☆☆☆☆",
+          "whale_behavior": "★★☆☆☆",
+          "capital_quality": "★★☆☆☆",
           "leverage_health": "★★★☆☆",
+          "retail_sentiment": "★★★☆☆",
+          "tokenomics": "★★★☆☆",
+          "composite": "★★★☆☆"
+        },
+        "tags": [
+          "趋势转强",
+          "OI减少",
+          "OI暴减",
+          "Funding降低",
+          "杠杆释放",
+          "散户偏多"
+        ],
+        "evidence": {
+          "trend": [
+            "24h涨跌幅: 5.414%。",
+            "相对上一条快照价格变化: -32.91%。",
+            "行为标签: 趋势转强。"
+          ],
+          "whale_behavior": [
+            "OI变化: -24.08%。",
+            "CVD相对上一条快照变化: 22.09K。",
+            "行为标签: OI减少、OI暴减。"
+          ],
+          "capital_quality": [
+            "24h成交量: 2.06B。",
+            "成交量相对上一条快照变化: 2.349%。",
+            "现货成交占总成交估算: 10.08%。"
+          ],
+          "leverage": [
+            "Funding Rate: 0.001742%。",
+            "Funding相对上一条快照变化: -0.005776pct。",
+            "强平总额缺失。",
+            "合约成交量相对上一条快照变化: -4.357%。",
+            "行为标签: OI减少、Funding降低、杠杆释放。"
+          ],
+          "retail": [
+            "多空比: 2.706。",
+            "行为标签: 散户偏多。"
+          ],
+          "tokenomics": [
+            "供应结构数据尚未接入，Tokenomics暂按中性处理。"
+          ],
+          "relative_strength": [
+            "缺少同日BTC/ETH参照或强弱差异不足，暂不输出相对强弱标签。"
+          ]
+        },
+        "confidence": {
+          "level": "中",
+          "support": [
+            "OI -24.08%，杠杆仓位明显释放。",
+            "Funding 0.001742%，费率未明显过热。",
+            "行为标签触发：杠杆释放。"
+          ],
+          "against": [
+            "多空比 2.706，散户偏多拥挤。"
+          ],
+          "conclusion": "等待确认"
+        },
+        "drivers": [
+          {
+            "name": "OI变化",
+            "weight": 5,
+            "stars": "★★★★★",
+            "direction": "支持",
+            "reason": "OI变化 -24.08%，当前阶段 下降趋势。"
+          },
+          {
+            "name": "多空比",
+            "weight": 5,
+            "stars": "★★★★★",
+            "direction": "反对",
+            "reason": "多空比 2.706。"
+          },
+          {
+            "name": "趋势健康",
+            "weight": 5,
+            "stars": "★★★★★",
+            "direction": "反对",
+            "reason": "趋势健康 16/100。"
+          },
+          {
+            "name": "杠杆健康",
+            "weight": 3,
+            "stars": "★★★☆☆",
+            "direction": "支持",
+            "reason": "杠杆健康 62/100。"
+          },
+          {
+            "name": "主动买卖盘(CVD)",
+            "weight": 2,
+            "stars": "★★☆☆☆",
+            "direction": "支持",
+            "reason": "CVD 7.70K。"
+          },
+          {
+            "name": "CVD变化",
+            "weight": 2,
+            "stars": "★★☆☆☆",
+            "direction": "支持",
+            "reason": "CVD相对上一条快照变化 22.09K。"
+          },
+          {
+            "name": "Funding",
+            "weight": 2,
+            "stars": "★★☆☆☆",
+            "direction": "支持",
+            "reason": "Funding 0.001742%，较上一条变化 -0.005776pct。"
+          }
+        ],
+        "raw_refs": {
+          "price": 45894.63,
+          "change_24h": 5.414,
+          "oi": 35718656483.5035,
+          "oi_delta": -24.0838,
+          "funding_rate": 0.00174161718,
+          "volume_24h": 2064133804.2134688,
+          "volume_delta": 2.349,
+          "cvd": 7697.726,
+          "cvd_delta": 22088.524,
+          "long_short_ratio": 2.7064
+        }
+      },
+      "ETH": {
+        "asset": "ETH",
+        "timestamp": "2026-12-07T06:44:15+08:00",
+        "date": "2026-12-07",
+        "phase": "下降趋势",
+        "summary": "趋势转强、杠杆释放，综合评分 56 /100。",
+        "biggest_change": "ETH 成交量变化 31.93%，换手强度出现变化。",
+        "scores": {
+          "valuation": 95,
+          "trend": 37,
+          "whale_behavior": 48,
+          "capital_quality": 49,
+          "leverage_health": 62,
+          "retail_sentiment": 65,
+          "tokenomics": 52,
+          "composite": 56
+        },
+        "score_stars": {
+          "valuation": "★★★★★",
+          "trend": "★★☆☆☆",
+          "whale_behavior": "★★☆☆☆",
+          "capital_quality": "★★☆☆☆",
+          "leverage_health": "★★★☆☆",
+          "retail_sentiment": "★★★☆☆",
+          "tokenomics": "★★★☆☆",
+          "composite": "★★★☆☆"
+        },
+        "tags": [
+          "趋势转强",
+          "OI减少",
+          "OI暴减",
+          "Funding降低",
+          "杠杆释放",
+          "散户偏多"
+        ],
+        "evidence": {
+          "trend": [
+            "24h涨跌幅: 7.14%。",
+            "相对上一条快照价格变化: -25.81%。",
+            "行为标签: 趋势转强。"
+          ],
+          "whale_behavior": [
+            "OI变化: -22.49%。",
+            "CVD相对上一条快照变化: 196.40K。",
+            "行为标签: OI减少、OI暴减。"
+          ],
+          "capital_quality": [
+            "24h成交量: 952.87M。",
+            "成交量相对上一条快照变化: 31.93%。",
+            "现货成交占总成交估算: 10.24%。"
+          ],
+          "leverage": [
+            "Funding Rate: -0.005132%。",
+            "Funding相对上一条快照变化: -0.006795pct。",
+            "强平总额缺失。",
+            "合约成交量相对上一条快照变化: -25.31%。",
+            "行为标签: OI减少、Funding降低、杠杆释放。"
+          ],
+          "retail": [
+            "多空比: 2.034。",
+            "行为标签: 散户偏多。"
+          ],
+          "tokenomics": [
+            "供应结构数据尚未接入，Tokenomics暂按中性处理。"
+          ],
+          "relative_strength": [
+            "缺少同日BTC/ETH参照或强弱差异不足，暂不输出相对强弱标签。"
+          ]
+        },
+        "confidence": {
+          "level": "中",
+          "support": [
+            "OI -22.49%，杠杆仓位明显释放。",
+            "合约成交量 -25.31%，杠杆活跃度下降。",
+            "Funding -0.005132%，费率未明显过热。",
+            "行为标签触发：杠杆释放。"
+          ],
+          "against": [
+            "成交量 31.93%，波动仍有放大迹象。",
+            "多空比 2.034，散户偏多拥挤。"
+          ],
+          "conclusion": "等待确认"
+        },
+        "drivers": [
+          {
+            "name": "OI变化",
+            "weight": 5,
+            "stars": "★★★★★",
+            "direction": "支持",
+            "reason": "OI变化 -22.49%，当前阶段 下降趋势。"
+          },
+          {
+            "name": "多空比",
+            "weight": 5,
+            "stars": "★★★★★",
+            "direction": "反对",
+            "reason": "多空比 2.034。"
+          },
+          {
+            "name": "成交量变化",
+            "weight": 4,
+            "stars": "★★★★☆",
+            "direction": "支持",
+            "reason": "成交量变化 31.93%。"
+          },
+          {
+            "name": "合约活跃度",
+            "weight": 3,
+            "stars": "★★★☆☆",
+            "direction": "支持",
+            "reason": "合约成交量变化 -25.31%。"
+          },
+          {
+            "name": "Funding",
+            "weight": 3,
+            "stars": "★★★☆☆",
+            "direction": "支持",
+            "reason": "Funding -0.005132%，较上一条变化 -0.006795pct。"
+          },
+          {
+            "name": "趋势健康",
+            "weight": 3,
+            "stars": "★★★☆☆",
+            "direction": "反对",
+            "reason": "趋势健康 37/100。"
+          },
+          {
+            "name": "杠杆健康",
+            "weight": 3,
+            "stars": "★★★☆☆",
+            "direction": "支持",
+            "reason": "杠杆健康 62/100。"
+          }
+        ],
+        "raw_refs": {
+          "price": 1431.85,
+          "change_24h": 7.14,
+          "oi": 18099108912.5212,
+          "oi_delta": -22.4862,
+          "funding_rate": -0.005132015957,
+          "volume_24h": 952867555.456717,
+          "volume_delta": 31.9305,
+          "cvd": 112066.638,
+          "cvd_delta": 196397.328,
+          "long_short_ratio": 2.034
+        }
+      },
+      "WLD": {
+        "asset": "WLD",
+        "timestamp": "2026-12-07T06:44:17+08:00",
+        "date": "2026-12-07",
+        "phase": "下降趋势",
+        "summary": "趋势转强，综合评分 42 /100。",
+        "biggest_change": "WLD OI变化 -29.92%，新增仓位状态发生变化。",
+        "scores": {
+          "valuation": 95,
+          "trend": 22,
+          "whale_behavior": 32,
+          "capital_quality": 30,
+          "leverage_health": 33,
+          "retail_sentiment": 72,
+          "tokenomics": 44,
+          "composite": 42
+        },
+        "score_stars": {
+          "valuation": "★★★★★",
+          "trend": "★☆☆☆☆",
+          "whale_behavior": "★★☆☆☆",
+          "capital_quality": "★★☆☆☆",
+          "leverage_health": "★★☆☆☆",
           "retail_sentiment": "★★★★☆",
           "tokenomics": "★★☆☆☆",
           "composite": "★★☆☆☆"
         },
         "tags": [
-          "趋势延续",
-          "成交衰减",
+          "趋势转强",
           "OI减少",
           "OI暴减",
           "Funding降低",
-          "空头拥挤",
-          "杠杆释放",
-          "空头衰减"
+          "空头拥挤"
         ],
         "evidence": {
           "trend": [
-            "24h涨跌幅: -3.025%。",
-            "相对上一条快照价格变化: -33.22%。",
-            "行为标签: 趋势延续。"
+            "24h涨跌幅: 5.797%。",
+            "相对上一条快照价格变化: -30.69%。",
+            "行为标签: 趋势转强。"
           ],
           "whale_behavior": [
-            "OI变化: -38.36%。",
-            "CVD相对上一条快照变化: -6.09M。",
+            "OI变化: -29.92%。",
+            "CVD相对上一条快照变化: 16.88M。",
             "行为标签: OI减少、OI暴减。"
           ],
           "capital_quality": [
-            "24h成交量: 13.27M。",
-            "成交量相对上一条快照变化: -50.89%。",
-            "现货成交占总成交估算: 10.79%。"
+            "24h成交量: 11.26M。",
+            "成交量相对上一条快照变化: -15.14%。",
+            "现货成交占总成交估算: 12.22%。"
           ],
           "leverage": [
-            "Funding Rate: -0.01261%。",
-            "Funding相对上一条快照变化: -0.02261pct。",
+            "Funding Rate: -0.0323%。",
+            "Funding相对上一条快照变化: -0.01969pct。",
             "强平总额缺失。",
-            "合约成交量相对上一条快照变化: -47.01%。",
-            "行为标签: OI减少、Funding降低、杠杆释放。"
+            "合约成交量相对上一条快照变化: -26.27%。",
+            "行为标签: OI减少、Funding降低。"
           ],
           "retail": [
-            "多空比: 1.387。",
+            "多空比: 1.401。",
             "未触发该组明确行为标签。"
           ],
           "tokenomics": [
@@ -390,113 +377,95 @@
         "confidence": {
           "level": "低",
           "support": [
-            "OI -38.36%，杠杆仓位明显释放。",
-            "成交量 -50.89%，追杀/换手强度衰减。",
-            "合约成交量 -47.01%，杠杆活跃度下降。",
-            "行为标签触发：空头衰减。",
-            "行为标签触发：杠杆释放。"
+            "OI -29.92%，杠杆仓位明显释放。",
+            "合约成交量 -26.27%，杠杆活跃度下降。",
+            "CVD变化 16.88M，主动卖压有缓和迹象。"
           ],
           "against": [
-            "Funding -0.01261%，空头拥挤但方向仍激烈。",
-            "CVD -20.45M，主动卖仍明显。",
-            "CVD变化 -6.09M，主动卖压继续增加。",
-            "主力行为评分 18/100，持续吸筹未确认。",
-            "资金质量评分 29/100，资金流入质量偏弱。"
+            "Funding -0.0323%，空头拥挤但方向仍激烈。",
+            "CVD -3.57M，主动卖仍明显。",
+            "主力行为评分 32/100，持续吸筹未确认。",
+            "资金质量评分 30/100，资金流入质量偏弱。"
           ],
           "conclusion": "证据不足"
         },
         "drivers": [
           {
-            "name": "主动买卖盘(CVD)",
-            "weight": 5,
-            "stars": "★★★★★",
-            "direction": "反对",
-            "reason": "CVD -20.45M。"
-          },
-          {
-            "name": "成交量变化",
+            "name": "CVD变化",
             "weight": 5,
             "stars": "★★★★★",
             "direction": "支持",
-            "reason": "成交量变化 -50.89%。"
+            "reason": "CVD相对上一条快照变化 16.88M。"
           },
           {
             "name": "OI变化",
             "weight": 5,
             "stars": "★★★★★",
             "direction": "支持",
-            "reason": "OI变化 -38.36%，当前阶段 等待确认。"
-          },
-          {
-            "name": "趋势健康",
-            "weight": 5,
-            "stars": "★★★★★",
-            "direction": "反对",
-            "reason": "趋势健康 0/100。"
-          },
-          {
-            "name": "合约活跃度",
-            "weight": 4,
-            "stars": "★★★★☆",
-            "direction": "支持",
-            "reason": "合约成交量变化 -47.01%。"
+            "reason": "OI变化 -29.92%，当前阶段 下降趋势。"
           },
           {
             "name": "Funding",
-            "weight": 4,
-            "stars": "★★★★☆",
+            "weight": 5,
+            "stars": "★★★★★",
             "direction": "反对",
-            "reason": "Funding -0.01261%，较上一条变化 -0.02261pct。"
+            "reason": "Funding -0.0323%，较上一条变化 -0.01969pct。"
           },
           {
-            "name": "主力评分",
+            "name": "资金质量",
             "weight": 4,
             "stars": "★★★★☆",
             "direction": "反对",
-            "reason": "主力评分 18/100。"
+            "reason": "资金质量 30/100。"
+          },
+          {
+            "name": "趋势健康",
+            "weight": 4,
+            "stars": "★★★★☆",
+            "direction": "反对",
+            "reason": "趋势健康 22/100。"
+          },
+          {
+            "name": "合约活跃度",
+            "weight": 3,
+            "stars": "★★★☆☆",
+            "direction": "支持",
+            "reason": "合约成交量变化 -26.27%。"
+          },
+          {
+            "name": "多空比",
+            "weight": 3,
+            "stars": "★★★☆☆",
+            "direction": "反对",
+            "reason": "多空比 1.401。"
           }
         ],
         "raw_refs": {
-          "price": 0.2949,
-          "change_24h": -3.025,
-          "oi": 274445101.6844,
-          "oi_delta": -38.359,
-          "funding_rate": -0.012613509084,
-          "volume_24h": 13266308.85918,
-          "volume_delta": -50.8905,
-          "cvd": -20448747.0,
-          "cvd_delta": -6090692.0,
-          "long_short_ratio": 1.3866
+          "price": 0.2044,
+          "change_24h": 5.797,
+          "oi": 192339095.0344,
+          "oi_delta": -29.9171,
+          "funding_rate": -0.032299788216,
+          "volume_24h": 11258098.18149,
+          "volume_delta": -15.1377,
+          "cvd": -3572874.0,
+          "cvd_delta": 16875873.0,
+          "long_short_ratio": 1.4015
         }
       }
     },
     "conclusion": {
-      "date": "2026-11-14",
-      "headline": "ETH 成交量变化 77.23%，换手强度出现变化。",
-      "summary": "BTC：下降趋势，杠杆释放，综合评分 40 /100。；ETH：下降趋势，杠杆释放，综合评分 39 /100。；WLD：等待确认，杠杆释放、空头衰减，综合评分 39 /100。",
-      "focus_asset": "ETH"
+      "date": "2026-12-07",
+      "headline": "WLD OI变化 -29.92%，新增仓位状态发生变化。",
+      "summary": "BTC：下降趋势，趋势转强、杠杆释放，综合评分 52 /100。；ETH：下降趋势，趋势转强、杠杆释放，综合评分 56 /100。；WLD：下降趋势，趋势转强，综合评分 42 /100。",
+      "focus_asset": "WLD"
     },
     "evolution": {
       "BTC": [
         {
-          "date": "2026-07-02",
-          "phase": "趋势延续",
-          "summary": "趋势转强，综合评分 65 /100。",
-          "driver": "多空比",
-          "driver_stars": "★★★★☆",
-          "driver_direction": "反对",
-          "new_tags": [
-            "趋势转强",
-            "OI平稳",
-            "散户偏多"
-          ],
-          "changed": true,
-          "composite": 65
-        },
-        {
           "date": "2026-07-03",
           "phase": "震荡",
-          "summary": "综合评分 53 /100。",
+          "summary": "综合评分 51 /100。",
           "driver": "合约活跃度",
           "driver_stars": "★★★★☆",
           "driver_direction": "支持",
@@ -505,12 +474,12 @@
             "Funding升高"
           ],
           "changed": true,
-          "composite": 53
+          "composite": 51
         },
         {
           "date": "2026-07-08",
           "phase": "震荡",
-          "summary": "综合评分 52 /100。",
+          "summary": "综合评分 49 /100。",
           "driver": "多空比",
           "driver_stars": "★★★★☆",
           "driver_direction": "反对",
@@ -518,18 +487,18 @@
             "Funding降低"
           ],
           "changed": false,
-          "composite": 52
+          "composite": 49
         },
         {
           "date": "2026-07-23",
           "phase": "等待确认",
-          "summary": "空头衰减，综合评分 58 /100。",
+          "summary": "空头衰减，综合评分 56 /100。",
           "driver": "杠杆健康",
           "driver_stars": "★★★★☆",
           "driver_direction": "支持",
           "new_tags": [],
           "changed": true,
-          "composite": 58
+          "composite": 56
         },
         {
           "date": "2026-09-29",
@@ -558,7 +527,7 @@
         {
           "date": "2026-11-14",
           "phase": "下降趋势",
-          "summary": "杠杆释放，综合评分 40 /100。",
+          "summary": "杠杆释放，综合评分 38 /100。",
           "driver": "成交量变化",
           "driver_stars": "★★★★★",
           "driver_direction": "反对",
@@ -567,28 +536,25 @@
             "杠杆释放"
           ],
           "changed": true,
-          "composite": 40
+          "composite": 38
+        },
+        {
+          "date": "2026-12-07",
+          "phase": "下降趋势",
+          "summary": "趋势转强、杠杆释放，综合评分 52 /100。",
+          "driver": "OI变化",
+          "driver_stars": "★★★★★",
+          "driver_direction": "支持",
+          "new_tags": [],
+          "changed": false,
+          "composite": 52
         }
       ],
       "ETH": [
         {
-          "date": "2026-07-02",
-          "phase": "趋势延续",
-          "summary": "趋势转强，综合评分 66 /100。",
-          "driver": "趋势健康",
-          "driver_stars": "★★★★★",
-          "driver_direction": "支持",
-          "new_tags": [
-            "趋势转强",
-            "散户偏多"
-          ],
-          "changed": true,
-          "composite": 66
-        },
-        {
           "date": "2026-07-03",
           "phase": "趋势延续",
-          "summary": "趋势转强，综合评分 68 /100。",
+          "summary": "趋势转强，综合评分 67 /100。",
           "driver": "趋势健康",
           "driver_stars": "★★★★★",
           "driver_direction": "支持",
@@ -598,12 +564,12 @@
             "ETH相对强势"
           ],
           "changed": false,
-          "composite": 68
+          "composite": 67
         },
         {
           "date": "2026-07-08",
           "phase": "等待确认",
-          "summary": "空头衰减，综合评分 50 /100。",
+          "summary": "空头衰减，综合评分 49 /100。",
           "driver": "多空比",
           "driver_stars": "★★★★★",
           "driver_direction": "反对",
@@ -613,12 +579,12 @@
             "空头衰减"
           ],
           "changed": true,
-          "composite": 50
+          "composite": 49
         },
         {
           "date": "2026-07-23",
           "phase": "等待确认",
-          "summary": "空头衰减，综合评分 58 /100。",
+          "summary": "空头衰减，综合评分 57 /100。",
           "driver": "多空比",
           "driver_stars": "★★★★☆",
           "driver_direction": "反对",
@@ -626,7 +592,7 @@
             "Funding降低"
           ],
           "changed": false,
-          "composite": 58
+          "composite": 57
         },
         {
           "date": "2026-09-29",
@@ -646,7 +612,7 @@
         {
           "date": "2026-10-29",
           "phase": "下降趋势",
-          "summary": "杠杆释放，综合评分 52 /100。",
+          "summary": "杠杆释放，综合评分 51 /100。",
           "driver": "成交量变化",
           "driver_stars": "★★★★★",
           "driver_direction": "支持",
@@ -655,12 +621,12 @@
             "杠杆释放"
           ],
           "changed": true,
-          "composite": 52
+          "composite": 51
         },
         {
           "date": "2026-11-14",
           "phase": "下降趋势",
-          "summary": "杠杆释放，综合评分 39 /100。",
+          "summary": "杠杆释放，综合评分 38 /100。",
           "driver": "成交量变化",
           "driver_stars": "★★★★★",
           "driver_direction": "反对",
@@ -670,21 +636,21 @@
             "合约成交放大"
           ],
           "changed": false,
-          "composite": 39
+          "composite": 38
+        },
+        {
+          "date": "2026-12-07",
+          "phase": "下降趋势",
+          "summary": "趋势转强、杠杆释放，综合评分 56 /100。",
+          "driver": "OI变化",
+          "driver_stars": "★★★★★",
+          "driver_direction": "支持",
+          "new_tags": [],
+          "changed": false,
+          "composite": 56
         }
       ],
       "WLD": [
-        {
-          "date": "2026-07-02",
-          "phase": "等待确认",
-          "summary": "空头衰减，但AI板块弱于BTC仍需验证。",
-          "driver": "主动买卖盘(CVD)",
-          "driver_stars": "★★★★★",
-          "driver_direction": "反对",
-          "new_tags": [],
-          "changed": false,
-          "composite": 50
-        },
         {
           "date": "2026-07-03",
           "phase": "趋势延续",
@@ -703,7 +669,7 @@
         {
           "date": "2026-07-08",
           "phase": "等待确认",
-          "summary": "杠杆释放、空头衰减，综合评分 44 /100。",
+          "summary": "杠杆释放、空头衰减，综合评分 43 /100。",
           "driver": "主动买卖盘(CVD)",
           "driver_stars": "★★★★★",
           "driver_direction": "反对",
@@ -713,7 +679,7 @@
             "OI暴减"
           ],
           "changed": true,
-          "composite": 44
+          "composite": 43
         },
         {
           "date": "2026-07-23",
@@ -739,7 +705,7 @@
             "吸筹观察"
           ],
           "changed": true,
-          "composite": 53
+          "composite": 52
         },
         {
           "date": "2026-10-29",
@@ -757,7 +723,7 @@
         {
           "date": "2026-11-14",
           "phase": "等待确认",
-          "summary": "杠杆释放、空头衰减，综合评分 39 /100。",
+          "summary": "杠杆释放、空头衰减，综合评分 38 /100。",
           "driver": "主动买卖盘(CVD)",
           "driver_stars": "★★★★★",
           "driver_direction": "反对",
@@ -766,7 +732,18 @@
             "空头拥挤"
           ],
           "changed": true,
-          "composite": 39
+          "composite": 38
+        },
+        {
+          "date": "2026-12-07",
+          "phase": "下降趋势",
+          "summary": "趋势转强，综合评分 42 /100。",
+          "driver": "CVD变化",
+          "driver_stars": "★★★★★",
+          "driver_direction": "支持",
+          "new_tags": [],
+          "changed": true,
+          "composite": 42
         }
       ]
     }
@@ -780,20 +757,20 @@
           "timestamp": "2026-06-23T18:24:49+08:00",
           "date": "2026-06-23",
           "phase": "吸筹观察",
-          "summary": "空头衰减、资金试探、吸筹观察，综合评分 58 /100。",
+          "summary": "空头衰减、资金试探、吸筹观察，综合评分 55 /100。",
           "biggest_change": "BTC OI变化 143.2%，新增仓位状态发生变化。",
           "scores": {
-            "valuation": 93,
+            "valuation": 71,
             "trend": 31,
             "whale_behavior": 76,
             "capital_quality": 50,
             "leverage_health": 54,
             "retail_sentiment": 55,
             "tokenomics": 52,
-            "composite": 58
+            "composite": 55
           },
           "score_stars": {
-            "valuation": "★★★★★",
+            "valuation": "★★★★☆",
             "trend": "★★☆☆☆",
             "whale_behavior": "★★★★☆",
             "capital_quality": "★★☆☆☆",
@@ -905,7 +882,7 @@
           "summary": "趋势转弱、加速下跌、AI板块弱于BTC，综合评分 48 /100。",
           "biggest_change": "WLD 新行为标签：趋势转弱、加速下跌、AI板块弱于BTC。",
           "scores": {
-            "valuation": 90,
+            "valuation": 89,
             "trend": 0,
             "whale_behavior": 50,
             "capital_quality": 50,
@@ -1007,7 +984,7 @@
       "conclusion": {
         "date": "2026-06-23",
         "headline": "BTC OI变化 143.2%，新增仓位状态发生变化。",
-        "summary": "BTC：吸筹观察，空头衰减、资金试探、吸筹观察，综合评分 58 /100。；WLD：下降趋势，趋势转弱、加速下跌、AI板块弱于BTC，综合评分 48 /100。",
+        "summary": "BTC：吸筹观察，空头衰减、资金试探、吸筹观察，综合评分 55 /100。；WLD：下降趋势，趋势转弱、加速下跌、AI板块弱于BTC，综合评分 48 /100。",
         "focus_asset": "BTC"
       },
       "evolution": {
@@ -1015,7 +992,7 @@
           {
             "date": "2026-06-23",
             "phase": "吸筹观察",
-            "summary": "空头衰减、资金试探、吸筹观察，综合评分 58 /100。",
+            "summary": "空头衰减、资金试探、吸筹观察，综合评分 55 /100。",
             "driver": "成交量变化",
             "driver_stars": "★★★★★",
             "driver_direction": "支持",
@@ -1025,7 +1002,7 @@
               "OI增加"
             ],
             "changed": false,
-            "composite": 58
+            "composite": 55
           }
         ],
         "ETH": [],
@@ -1056,20 +1033,20 @@
           "timestamp": "2026-06-25T16:08:57+08:00",
           "date": "2026-06-25",
           "phase": "震荡",
-          "summary": "综合评分 58 /100。",
+          "summary": "综合评分 57 /100。",
           "biggest_change": "ETH 新行为标签：震荡、OI平稳。",
           "scores": {
-            "valuation": 95,
+            "valuation": 85,
             "trend": 46,
             "whale_behavior": 50,
             "capital_quality": 50,
             "leverage_health": 72,
             "retail_sentiment": 55,
             "tokenomics": 52,
-            "composite": 58
+            "composite": 57
           },
           "score_stars": {
-            "valuation": "★★★★★",
+            "valuation": "★★★★☆",
             "trend": "★★☆☆☆",
             "whale_behavior": "★★☆☆☆",
             "capital_quality": "★★☆☆☆",
@@ -1163,20 +1140,20 @@
           "timestamp": "2026-06-25T16:08:55+08:00",
           "date": "2026-06-25",
           "phase": "吸筹观察",
-          "summary": "资金试探、吸筹观察，综合评分 60 /100。",
+          "summary": "资金试探、吸筹观察，综合评分 58 /100。",
           "biggest_change": "BTC 成交量变化 44.56%，换手强度出现变化。",
           "scores": {
-            "valuation": 94,
+            "valuation": 72,
             "trend": 43,
             "whale_behavior": 64,
             "capital_quality": 50,
             "leverage_health": 72,
             "retail_sentiment": 55,
             "tokenomics": 52,
-            "composite": 60
+            "composite": 58
           },
           "score_stars": {
-            "valuation": "★★★★★",
+            "valuation": "★★★★☆",
             "trend": "★★☆☆☆",
             "whale_behavior": "★★★☆☆",
             "capital_quality": "★★☆☆☆",
@@ -1283,7 +1260,7 @@
           "summary": "空头衰减，综合评分 54 /100。",
           "biggest_change": "WLD 成交量变化 -17.43%，换手强度出现变化。",
           "scores": {
-            "valuation": 91,
+            "valuation": 89,
             "trend": 28,
             "whale_behavior": 51,
             "capital_quality": 50,
@@ -1293,7 +1270,7 @@
             "composite": 54
           },
           "score_stars": {
-            "valuation": "★★★★★",
+            "valuation": "★★★★☆",
             "trend": "★☆☆☆☆",
             "whale_behavior": "★★★☆☆",
             "capital_quality": "★★☆☆☆",
@@ -1396,7 +1373,7 @@
       "conclusion": {
         "date": "2026-06-25",
         "headline": "BTC 成交量变化 44.56%，换手强度出现变化。",
-        "summary": "BTC：吸筹观察，资金试探、吸筹观察，综合评分 60 /100。；ETH：震荡，综合评分 58 /100。；WLD：等待确认，空头衰减，综合评分 54 /100。",
+        "summary": "BTC：吸筹观察，资金试探、吸筹观察，综合评分 58 /100。；ETH：震荡，综合评分 57 /100。；WLD：等待确认，空头衰减，综合评分 54 /100。",
         "focus_asset": "BTC"
       },
       "evolution": {
@@ -1404,7 +1381,7 @@
           {
             "date": "2026-06-23",
             "phase": "吸筹观察",
-            "summary": "空头衰减、资金试探、吸筹观察，综合评分 58 /100。",
+            "summary": "空头衰减、资金试探、吸筹观察，综合评分 55 /100。",
             "driver": "成交量变化",
             "driver_stars": "★★★★★",
             "driver_direction": "支持",
@@ -1414,12 +1391,12 @@
               "OI增加"
             ],
             "changed": false,
-            "composite": 58
+            "composite": 55
           },
           {
             "date": "2026-06-25",
             "phase": "吸筹观察",
-            "summary": "资金试探、吸筹观察，综合评分 60 /100。",
+            "summary": "资金试探、吸筹观察，综合评分 58 /100。",
             "driver": "成交量变化",
             "driver_stars": "★★★★☆",
             "driver_direction": "反对",
@@ -1428,14 +1405,14 @@
               "放量下跌"
             ],
             "changed": false,
-            "composite": 60
+            "composite": 58
           }
         ],
         "ETH": [
           {
             "date": "2026-06-25",
             "phase": "震荡",
-            "summary": "综合评分 58 /100。",
+            "summary": "综合评分 57 /100。",
             "driver": "杠杆健康",
             "driver_stars": "★★★★☆",
             "driver_direction": "支持",
@@ -1444,7 +1421,7 @@
               "OI平稳"
             ],
             "changed": false,
-            "composite": 58
+            "composite": 57
           }
         ],
         "WLD": [
@@ -1489,20 +1466,20 @@
           "timestamp": "2026-07-02T20:59:28+08:00",
           "date": "2026-07-02",
           "phase": "趋势延续",
-          "summary": "趋势转强，综合评分 65 /100。",
-          "biggest_change": "BTC 综合行为评分为 65 /100。",
+          "summary": "趋势转强，综合评分 62 /100。",
+          "biggest_change": "BTC 新行为标签：趋势转强、OI平稳、散户偏多。",
           "scores": {
-            "valuation": 95,
+            "valuation": 72,
             "trend": 81,
             "whale_behavior": 53,
             "capital_quality": 48,
             "leverage_health": 67,
             "retail_sentiment": 65,
             "tokenomics": 52,
-            "composite": 65
+            "composite": 62
           },
           "score_stars": {
-            "valuation": "★★★★★",
+            "valuation": "★★★★☆",
             "trend": "★★★★☆",
             "whale_behavior": "★★★☆☆",
             "capital_quality": "★★☆☆☆",
@@ -1630,20 +1607,20 @@
           "timestamp": "2026-07-02T20:59:31+08:00",
           "date": "2026-07-02",
           "phase": "趋势延续",
-          "summary": "趋势转强，综合评分 66 /100。",
-          "biggest_change": "ETH 综合行为评分为 66 /100。",
+          "summary": "趋势转强，综合评分 65 /100。",
+          "biggest_change": "ETH 综合行为评分为 65 /100。",
           "scores": {
-            "valuation": 95,
+            "valuation": 85,
             "trend": 84,
             "whale_behavior": 53,
             "capital_quality": 47,
             "leverage_health": 69,
             "retail_sentiment": 65,
             "tokenomics": 52,
-            "composite": 66
+            "composite": 65
           },
           "score_stars": {
-            "valuation": "★★★★★",
+            "valuation": "★★★★☆",
             "trend": "★★★★☆",
             "whale_behavior": "★★★☆☆",
             "capital_quality": "★★☆☆☆",
@@ -1774,7 +1751,7 @@
           "summary": "空头衰减，但AI板块弱于BTC仍需验证。",
           "biggest_change": "WLD 新行为标签：震荡、OI平稳、空头衰减。",
           "scores": {
-            "valuation": 93,
+            "valuation": 92,
             "trend": 41,
             "whale_behavior": 36,
             "capital_quality": 31,
@@ -1914,8 +1891,8 @@
       },
       "conclusion": {
         "date": "2026-07-02",
-        "headline": "ETH 综合行为评分为 66 /100。",
-        "summary": "BTC：趋势延续，趋势转强，综合评分 65 /100。；ETH：趋势延续，趋势转强，综合评分 66 /100。；WLD：等待确认，空头衰减，但AI板块弱于BTC仍需验证。",
+        "headline": "ETH 综合行为评分为 65 /100。",
+        "summary": "BTC：趋势延续，趋势转强，综合评分 62 /100。；ETH：趋势延续，趋势转强，综合评分 65 /100。；WLD：等待确认，空头衰减，但AI板块弱于BTC仍需验证。",
         "focus_asset": "ETH"
       },
       "evolution": {
@@ -1923,7 +1900,7 @@
           {
             "date": "2026-06-23",
             "phase": "吸筹观察",
-            "summary": "空头衰减、资金试探、吸筹观察，综合评分 58 /100。",
+            "summary": "空头衰减、资金试探、吸筹观察，综合评分 55 /100。",
             "driver": "成交量变化",
             "driver_stars": "★★★★★",
             "driver_direction": "支持",
@@ -1933,12 +1910,12 @@
               "OI增加"
             ],
             "changed": false,
-            "composite": 58
+            "composite": 55
           },
           {
             "date": "2026-06-25",
             "phase": "吸筹观察",
-            "summary": "资金试探、吸筹观察，综合评分 60 /100。",
+            "summary": "资金试探、吸筹观察，综合评分 58 /100。",
             "driver": "成交量变化",
             "driver_stars": "★★★★☆",
             "driver_direction": "反对",
@@ -1947,12 +1924,12 @@
               "放量下跌"
             ],
             "changed": false,
-            "composite": 60
+            "composite": 58
           },
           {
             "date": "2026-07-02",
             "phase": "趋势延续",
-            "summary": "趋势转强，综合评分 65 /100。",
+            "summary": "趋势转强，综合评分 62 /100。",
             "driver": "多空比",
             "driver_stars": "★★★★☆",
             "driver_direction": "反对",
@@ -1962,14 +1939,14 @@
               "散户偏多"
             ],
             "changed": true,
-            "composite": 65
+            "composite": 62
           }
         ],
         "ETH": [
           {
             "date": "2026-06-25",
             "phase": "震荡",
-            "summary": "综合评分 58 /100。",
+            "summary": "综合评分 57 /100。",
             "driver": "杠杆健康",
             "driver_stars": "★★★★☆",
             "driver_direction": "支持",
@@ -1978,12 +1955,12 @@
               "OI平稳"
             ],
             "changed": false,
-            "composite": 58
+            "composite": 57
           },
           {
             "date": "2026-07-02",
             "phase": "趋势延续",
-            "summary": "趋势转强，综合评分 66 /100。",
+            "summary": "趋势转强，综合评分 65 /100。",
             "driver": "趋势健康",
             "driver_stars": "★★★★★",
             "driver_direction": "支持",
@@ -1992,7 +1969,7 @@
               "散户偏多"
             ],
             "changed": true,
-            "composite": 66
+            "composite": 65
           }
         ],
         "WLD": [
@@ -2048,20 +2025,20 @@
           "timestamp": "2026-07-03T18:47:56+08:00",
           "date": "2026-07-03",
           "phase": "震荡",
-          "summary": "综合评分 53 /100。",
+          "summary": "综合评分 51 /100。",
           "biggest_change": "BTC 成交量变化 -25.76%，换手强度出现变化。",
           "scores": {
-            "valuation": 94,
+            "valuation": 71,
             "trend": 56,
             "whale_behavior": 32,
             "capital_quality": 29,
             "leverage_health": 66,
             "retail_sentiment": 65,
             "tokenomics": 52,
-            "composite": 53
+            "composite": 51
           },
           "score_stars": {
-            "valuation": "★★★★★",
+            "valuation": "★★★★☆",
             "trend": "★★★☆☆",
             "whale_behavior": "★★☆☆☆",
             "capital_quality": "★☆☆☆☆",
@@ -2194,17 +2171,17 @@
           "timestamp": "2026-07-03T18:47:59+08:00",
           "date": "2026-07-03",
           "phase": "趋势延续",
-          "summary": "趋势转强，综合评分 68 /100。",
-          "biggest_change": "ETH 综合行为评分为 68 /100。",
+          "summary": "趋势转强，综合评分 67 /100。",
+          "biggest_change": "ETH 综合行为评分为 67 /100。",
           "scores": {
-            "valuation": 90,
+            "valuation": 81,
             "trend": 94,
             "whale_behavior": 61,
             "capital_quality": 47,
             "leverage_health": 66,
             "retail_sentiment": 65,
             "tokenomics": 52,
-            "composite": 68
+            "composite": 67
           },
           "score_stars": {
             "valuation": "★★★★☆",
@@ -2339,7 +2316,7 @@
           "summary": "趋势转强，综合评分 66 /100。",
           "biggest_change": "WLD CVD变化 40.32M，主动买卖方向需要关注。",
           "scores": {
-            "valuation": 93,
+            "valuation": 91,
             "trend": 100,
             "whale_behavior": 68,
             "capital_quality": 31,
@@ -2481,8 +2458,8 @@
       },
       "conclusion": {
         "date": "2026-07-03",
-        "headline": "ETH 综合行为评分为 68 /100。",
-        "summary": "BTC：震荡，综合评分 53 /100。；ETH：趋势延续，趋势转强，综合评分 68 /100。；WLD：趋势延续，趋势转强，综合评分 66 /100。",
+        "headline": "ETH 综合行为评分为 67 /100。",
+        "summary": "BTC：震荡，综合评分 51 /100。；ETH：趋势延续，趋势转强，综合评分 67 /100。；WLD：趋势延续，趋势转强，综合评分 66 /100。",
         "focus_asset": "ETH"
       },
       "evolution": {
@@ -2490,7 +2467,7 @@
           {
             "date": "2026-06-23",
             "phase": "吸筹观察",
-            "summary": "空头衰减、资金试探、吸筹观察，综合评分 58 /100。",
+            "summary": "空头衰减、资金试探、吸筹观察，综合评分 55 /100。",
             "driver": "成交量变化",
             "driver_stars": "★★★★★",
             "driver_direction": "支持",
@@ -2500,12 +2477,12 @@
               "OI增加"
             ],
             "changed": false,
-            "composite": 58
+            "composite": 55
           },
           {
             "date": "2026-06-25",
             "phase": "吸筹观察",
-            "summary": "资金试探、吸筹观察，综合评分 60 /100。",
+            "summary": "资金试探、吸筹观察，综合评分 58 /100。",
             "driver": "成交量变化",
             "driver_stars": "★★★★☆",
             "driver_direction": "反对",
@@ -2514,12 +2491,12 @@
               "放量下跌"
             ],
             "changed": false,
-            "composite": 60
+            "composite": 58
           },
           {
             "date": "2026-07-02",
             "phase": "趋势延续",
-            "summary": "趋势转强，综合评分 65 /100。",
+            "summary": "趋势转强，综合评分 62 /100。",
             "driver": "多空比",
             "driver_stars": "★★★★☆",
             "driver_direction": "反对",
@@ -2529,12 +2506,12 @@
               "散户偏多"
             ],
             "changed": true,
-            "composite": 65
+            "composite": 62
           },
           {
             "date": "2026-07-03",
             "phase": "震荡",
-            "summary": "综合评分 53 /100。",
+            "summary": "综合评分 51 /100。",
             "driver": "合约活跃度",
             "driver_stars": "★★★★☆",
             "driver_direction": "支持",
@@ -2543,14 +2520,14 @@
               "Funding升高"
             ],
             "changed": true,
-            "composite": 53
+            "composite": 51
           }
         ],
         "ETH": [
           {
             "date": "2026-06-25",
             "phase": "震荡",
-            "summary": "综合评分 58 /100。",
+            "summary": "综合评分 57 /100。",
             "driver": "杠杆健康",
             "driver_stars": "★★★★☆",
             "driver_direction": "支持",
@@ -2559,12 +2536,12 @@
               "OI平稳"
             ],
             "changed": false,
-            "composite": 58
+            "composite": 57
           },
           {
             "date": "2026-07-02",
             "phase": "趋势延续",
-            "summary": "趋势转强，综合评分 66 /100。",
+            "summary": "趋势转强，综合评分 65 /100。",
             "driver": "趋势健康",
             "driver_stars": "★★★★★",
             "driver_direction": "支持",
@@ -2573,12 +2550,12 @@
               "散户偏多"
             ],
             "changed": true,
-            "composite": 66
+            "composite": 65
           },
           {
             "date": "2026-07-03",
             "phase": "趋势延续",
-            "summary": "趋势转强，综合评分 68 /100。",
+            "summary": "趋势转强，综合评分 67 /100。",
             "driver": "趋势健康",
             "driver_stars": "★★★★★",
             "driver_direction": "支持",
@@ -2588,7 +2565,7 @@
               "ETH相对强势"
             ],
             "changed": false,
-            "composite": 68
+            "composite": 67
           }
         ],
         "WLD": [
@@ -2659,27 +2636,27 @@
           "timestamp": "2026-07-08T22:02:51+08:00",
           "date": "2026-07-08",
           "phase": "震荡",
-          "summary": "综合评分 52 /100。",
+          "summary": "综合评分 49 /100。",
           "biggest_change": "BTC 新行为标签：震荡、OI平稳、Funding降低。",
           "scores": {
-            "valuation": 94,
+            "valuation": 71,
             "trend": 43,
             "whale_behavior": 33,
             "capital_quality": 29,
             "leverage_health": 69,
             "retail_sentiment": 65,
             "tokenomics": 52,
-            "composite": 52
+            "composite": 49
           },
           "score_stars": {
-            "valuation": "★★★★★",
+            "valuation": "★★★★☆",
             "trend": "★★☆☆☆",
             "whale_behavior": "★★☆☆☆",
             "capital_quality": "★☆☆☆☆",
             "leverage_health": "★★★☆☆",
             "retail_sentiment": "★★★☆☆",
             "tokenomics": "★★★☆☆",
-            "composite": "★★★☆☆"
+            "composite": "★★☆☆☆"
           },
           "tags": [
             "震荡",
@@ -2803,20 +2780,20 @@
           "timestamp": "2026-07-08T22:02:55+08:00",
           "date": "2026-07-08",
           "phase": "等待确认",
-          "summary": "空头衰减，综合评分 50 /100。",
+          "summary": "空头衰减，综合评分 49 /100。",
           "biggest_change": "ETH 成交量变化 -22.16%，换手强度出现变化。",
           "scores": {
-            "valuation": 91,
+            "valuation": 82,
             "trend": 41,
             "whale_behavior": 32,
             "capital_quality": 27,
             "leverage_health": 67,
             "retail_sentiment": 65,
             "tokenomics": 52,
-            "composite": 50
+            "composite": 49
           },
           "score_stars": {
-            "valuation": "★★★★★",
+            "valuation": "★★★★☆",
             "trend": "★★☆☆☆",
             "whale_behavior": "★★☆☆☆",
             "capital_quality": "★☆☆☆☆",
@@ -2948,17 +2925,17 @@
           "timestamp": "2026-07-08T22:02:59+08:00",
           "date": "2026-07-08",
           "phase": "等待确认",
-          "summary": "杠杆释放、空头衰减，综合评分 44 /100。",
+          "summary": "杠杆释放、空头衰减，综合评分 43 /100。",
           "biggest_change": "WLD 成交量变化 -55.16%，换手强度出现变化。",
           "scores": {
-            "valuation": 93,
+            "valuation": 92,
             "trend": 25,
             "whale_behavior": 18,
             "capital_quality": 29,
             "leverage_health": 69,
             "retail_sentiment": 52,
             "tokenomics": 44,
-            "composite": 44
+            "composite": 43
           },
           "score_stars": {
             "valuation": "★★★★★",
@@ -3097,7 +3074,7 @@
       "conclusion": {
         "date": "2026-07-08",
         "headline": "WLD 成交量变化 -55.16%，换手强度出现变化。",
-        "summary": "BTC：震荡，综合评分 52 /100。；ETH：等待确认，空头衰减，综合评分 50 /100。；WLD：等待确认，杠杆释放、空头衰减，综合评分 44 /100。",
+        "summary": "BTC：震荡，综合评分 49 /100。；ETH：等待确认，空头衰减，综合评分 49 /100。；WLD：等待确认，杠杆释放、空头衰减，综合评分 43 /100。",
         "focus_asset": "WLD"
       },
       "evolution": {
@@ -3105,7 +3082,7 @@
           {
             "date": "2026-06-23",
             "phase": "吸筹观察",
-            "summary": "空头衰减、资金试探、吸筹观察，综合评分 58 /100。",
+            "summary": "空头衰减、资金试探、吸筹观察，综合评分 55 /100。",
             "driver": "成交量变化",
             "driver_stars": "★★★★★",
             "driver_direction": "支持",
@@ -3115,12 +3092,12 @@
               "OI增加"
             ],
             "changed": false,
-            "composite": 58
+            "composite": 55
           },
           {
             "date": "2026-06-25",
             "phase": "吸筹观察",
-            "summary": "资金试探、吸筹观察，综合评分 60 /100。",
+            "summary": "资金试探、吸筹观察，综合评分 58 /100。",
             "driver": "成交量变化",
             "driver_stars": "★★★★☆",
             "driver_direction": "反对",
@@ -3129,12 +3106,12 @@
               "放量下跌"
             ],
             "changed": false,
-            "composite": 60
+            "composite": 58
           },
           {
             "date": "2026-07-02",
             "phase": "趋势延续",
-            "summary": "趋势转强，综合评分 65 /100。",
+            "summary": "趋势转强，综合评分 62 /100。",
             "driver": "多空比",
             "driver_stars": "★★★★☆",
             "driver_direction": "反对",
@@ -3144,12 +3121,12 @@
               "散户偏多"
             ],
             "changed": true,
-            "composite": 65
+            "composite": 62
           },
           {
             "date": "2026-07-03",
             "phase": "震荡",
-            "summary": "综合评分 53 /100。",
+            "summary": "综合评分 51 /100。",
             "driver": "合约活跃度",
             "driver_stars": "★★★★☆",
             "driver_direction": "支持",
@@ -3158,12 +3135,12 @@
               "Funding升高"
             ],
             "changed": true,
-            "composite": 53
+            "composite": 51
           },
           {
             "date": "2026-07-08",
             "phase": "震荡",
-            "summary": "综合评分 52 /100。",
+            "summary": "综合评分 49 /100。",
             "driver": "多空比",
             "driver_stars": "★★★★☆",
             "driver_direction": "反对",
@@ -3171,14 +3148,14 @@
               "Funding降低"
             ],
             "changed": false,
-            "composite": 52
+            "composite": 49
           }
         ],
         "ETH": [
           {
             "date": "2026-06-25",
             "phase": "震荡",
-            "summary": "综合评分 58 /100。",
+            "summary": "综合评分 57 /100。",
             "driver": "杠杆健康",
             "driver_stars": "★★★★☆",
             "driver_direction": "支持",
@@ -3187,12 +3164,12 @@
               "OI平稳"
             ],
             "changed": false,
-            "composite": 58
+            "composite": 57
           },
           {
             "date": "2026-07-02",
             "phase": "趋势延续",
-            "summary": "趋势转强，综合评分 66 /100。",
+            "summary": "趋势转强，综合评分 65 /100。",
             "driver": "趋势健康",
             "driver_stars": "★★★★★",
             "driver_direction": "支持",
@@ -3201,12 +3178,12 @@
               "散户偏多"
             ],
             "changed": true,
-            "composite": 66
+            "composite": 65
           },
           {
             "date": "2026-07-03",
             "phase": "趋势延续",
-            "summary": "趋势转强，综合评分 68 /100。",
+            "summary": "趋势转强，综合评分 67 /100。",
             "driver": "趋势健康",
             "driver_stars": "★★★★★",
             "driver_direction": "支持",
@@ -3216,12 +3193,12 @@
               "ETH相对强势"
             ],
             "changed": false,
-            "composite": 68
+            "composite": 67
           },
           {
             "date": "2026-07-08",
             "phase": "等待确认",
-            "summary": "空头衰减，综合评分 50 /100。",
+            "summary": "空头衰减，综合评分 49 /100。",
             "driver": "多空比",
             "driver_stars": "★★★★★",
             "driver_direction": "反对",
@@ -3231,7 +3208,7 @@
               "空头衰减"
             ],
             "changed": true,
-            "composite": 50
+            "composite": 49
           }
         ],
         "WLD": [
@@ -3294,7 +3271,7 @@
           {
             "date": "2026-07-08",
             "phase": "等待确认",
-            "summary": "杠杆释放、空头衰减，综合评分 44 /100。",
+            "summary": "杠杆释放、空头衰减，综合评分 43 /100。",
             "driver": "主动买卖盘(CVD)",
             "driver_stars": "★★★★★",
             "driver_direction": "反对",
@@ -3304,7 +3281,7 @@
               "OI暴减"
             ],
             "changed": true,
-            "composite": 44
+            "composite": 43
           }
         ]
       }
@@ -3317,20 +3294,20 @@
           "timestamp": "2026-07-23T09:14:23+08:00",
           "date": "2026-07-23",
           "phase": "等待确认",
-          "summary": "空头衰减，综合评分 58 /100。",
+          "summary": "空头衰减，综合评分 56 /100。",
           "biggest_change": "BTC 新行为标签：震荡、OI平稳、Funding降低。",
           "scores": {
-            "valuation": 83,
+            "valuation": 65,
             "trend": 48,
             "whale_behavior": 53,
             "capital_quality": 50,
             "leverage_health": 71,
             "retail_sentiment": 63,
             "tokenomics": 52,
-            "composite": 58
+            "composite": 56
           },
           "score_stars": {
-            "valuation": "★★★★☆",
+            "valuation": "★★★☆☆",
             "trend": "★★☆☆☆",
             "whale_behavior": "★★★☆☆",
             "capital_quality": "★★☆☆☆",
@@ -3460,17 +3437,17 @@
           "timestamp": "2026-07-23T09:14:28+08:00",
           "date": "2026-07-23",
           "phase": "等待确认",
-          "summary": "空头衰减，综合评分 58 /100。",
+          "summary": "空头衰减，综合评分 57 /100。",
           "biggest_change": "ETH 新行为标签：震荡、OI平稳、Funding降低。",
           "scores": {
-            "valuation": 80,
+            "valuation": 73,
             "trend": 50,
             "whale_behavior": 51,
             "capital_quality": 47,
             "leverage_health": 72,
             "retail_sentiment": 65,
             "tokenomics": 52,
-            "composite": 58
+            "composite": 57
           },
           "score_stars": {
             "valuation": "★★★★☆",
@@ -3607,7 +3584,7 @@
           "summary": "综合评分 52 /100。",
           "biggest_change": "WLD 新行为标签：震荡、OI平稳、Funding降低。",
           "scores": {
-            "valuation": 93,
+            "valuation": 92,
             "trend": 52,
             "whale_behavior": 33,
             "capital_quality": 29,
@@ -3747,16 +3724,16 @@
       },
       "conclusion": {
         "date": "2026-07-23",
-        "headline": "BTC 新行为标签：震荡、OI平稳、Funding降低。",
-        "summary": "BTC：等待确认，空头衰减，综合评分 58 /100。；ETH：等待确认，空头衰减，综合评分 58 /100。；WLD：震荡，综合评分 52 /100。",
-        "focus_asset": "BTC"
+        "headline": "ETH 新行为标签：震荡、OI平稳、Funding降低。",
+        "summary": "BTC：等待确认，空头衰减，综合评分 56 /100。；ETH：等待确认，空头衰减，综合评分 57 /100。；WLD：震荡，综合评分 52 /100。",
+        "focus_asset": "ETH"
       },
       "evolution": {
         "BTC": [
           {
             "date": "2026-06-23",
             "phase": "吸筹观察",
-            "summary": "空头衰减、资金试探、吸筹观察，综合评分 58 /100。",
+            "summary": "空头衰减、资金试探、吸筹观察，综合评分 55 /100。",
             "driver": "成交量变化",
             "driver_stars": "★★★★★",
             "driver_direction": "支持",
@@ -3766,12 +3743,12 @@
               "OI增加"
             ],
             "changed": false,
-            "composite": 58
+            "composite": 55
           },
           {
             "date": "2026-06-25",
             "phase": "吸筹观察",
-            "summary": "资金试探、吸筹观察，综合评分 60 /100。",
+            "summary": "资金试探、吸筹观察，综合评分 58 /100。",
             "driver": "成交量变化",
             "driver_stars": "★★★★☆",
             "driver_direction": "反对",
@@ -3780,12 +3757,12 @@
               "放量下跌"
             ],
             "changed": false,
-            "composite": 60
+            "composite": 58
           },
           {
             "date": "2026-07-02",
             "phase": "趋势延续",
-            "summary": "趋势转强，综合评分 65 /100。",
+            "summary": "趋势转强，综合评分 62 /100。",
             "driver": "多空比",
             "driver_stars": "★★★★☆",
             "driver_direction": "反对",
@@ -3795,12 +3772,12 @@
               "散户偏多"
             ],
             "changed": true,
-            "composite": 65
+            "composite": 62
           },
           {
             "date": "2026-07-03",
             "phase": "震荡",
-            "summary": "综合评分 53 /100。",
+            "summary": "综合评分 51 /100。",
             "driver": "合约活跃度",
             "driver_stars": "★★★★☆",
             "driver_direction": "支持",
@@ -3809,12 +3786,12 @@
               "Funding升高"
             ],
             "changed": true,
-            "composite": 53
+            "composite": 51
           },
           {
             "date": "2026-07-08",
             "phase": "震荡",
-            "summary": "综合评分 52 /100。",
+            "summary": "综合评分 49 /100。",
             "driver": "多空比",
             "driver_stars": "★★★★☆",
             "driver_direction": "反对",
@@ -3822,25 +3799,25 @@
               "Funding降低"
             ],
             "changed": false,
-            "composite": 52
+            "composite": 49
           },
           {
             "date": "2026-07-23",
             "phase": "等待确认",
-            "summary": "空头衰减，综合评分 58 /100。",
+            "summary": "空头衰减，综合评分 56 /100。",
             "driver": "杠杆健康",
             "driver_stars": "★★★★☆",
             "driver_direction": "支持",
             "new_tags": [],
             "changed": true,
-            "composite": 58
+            "composite": 56
           }
         ],
         "ETH": [
           {
             "date": "2026-06-25",
             "phase": "震荡",
-            "summary": "综合评分 58 /100。",
+            "summary": "综合评分 57 /100。",
             "driver": "杠杆健康",
             "driver_stars": "★★★★☆",
             "driver_direction": "支持",
@@ -3849,12 +3826,12 @@
               "OI平稳"
             ],
             "changed": false,
-            "composite": 58
+            "composite": 57
           },
           {
             "date": "2026-07-02",
             "phase": "趋势延续",
-            "summary": "趋势转强，综合评分 66 /100。",
+            "summary": "趋势转强，综合评分 65 /100。",
             "driver": "趋势健康",
             "driver_stars": "★★★★★",
             "driver_direction": "支持",
@@ -3863,12 +3840,12 @@
               "散户偏多"
             ],
             "changed": true,
-            "composite": 66
+            "composite": 65
           },
           {
             "date": "2026-07-03",
             "phase": "趋势延续",
-            "summary": "趋势转强，综合评分 68 /100。",
+            "summary": "趋势转强，综合评分 67 /100。",
             "driver": "趋势健康",
             "driver_stars": "★★★★★",
             "driver_direction": "支持",
@@ -3878,12 +3855,12 @@
               "ETH相对强势"
             ],
             "changed": false,
-            "composite": 68
+            "composite": 67
           },
           {
             "date": "2026-07-08",
             "phase": "等待确认",
-            "summary": "空头衰减，综合评分 50 /100。",
+            "summary": "空头衰减，综合评分 49 /100。",
             "driver": "多空比",
             "driver_stars": "★★★★★",
             "driver_direction": "反对",
@@ -3893,12 +3870,12 @@
               "空头衰减"
             ],
             "changed": true,
-            "composite": 50
+            "composite": 49
           },
           {
             "date": "2026-07-23",
             "phase": "等待确认",
-            "summary": "空头衰减，综合评分 58 /100。",
+            "summary": "空头衰减，综合评分 57 /100。",
             "driver": "多空比",
             "driver_stars": "★★★★☆",
             "driver_direction": "反对",
@@ -3906,7 +3883,7 @@
               "Funding降低"
             ],
             "changed": false,
-            "composite": 58
+            "composite": 57
           }
         ],
         "WLD": [
@@ -3969,7 +3946,7 @@
           {
             "date": "2026-07-08",
             "phase": "等待确认",
-            "summary": "杠杆释放、空头衰减，综合评分 44 /100。",
+            "summary": "杠杆释放、空头衰减，综合评分 43 /100。",
             "driver": "主动买卖盘(CVD)",
             "driver_stars": "★★★★★",
             "driver_direction": "反对",
@@ -3979,7 +3956,7 @@
               "OI暴减"
             ],
             "changed": true,
-            "composite": 44
+            "composite": 43
           },
           {
             "date": "2026-07-23",
@@ -4302,17 +4279,17 @@
           "summary": "资金试探、吸筹观察，但趋势转弱、加速下跌仍需验证。",
           "biggest_change": "WLD 成交量变化 432.4%，换手强度出现变化。",
           "scores": {
-            "valuation": 92,
+            "valuation": 90,
             "trend": 38,
             "whale_behavior": 62,
             "capital_quality": 31,
             "leverage_health": 52,
             "retail_sentiment": 65,
             "tokenomics": 44,
-            "composite": 53
+            "composite": 52
           },
           "score_stars": {
-            "valuation": "★★★★★",
+            "valuation": "★★★★☆",
             "trend": "★★☆☆☆",
             "whale_behavior": "★★★☆☆",
             "capital_quality": "★★☆☆☆",
@@ -4458,7 +4435,7 @@
           {
             "date": "2026-06-23",
             "phase": "吸筹观察",
-            "summary": "空头衰减、资金试探、吸筹观察，综合评分 58 /100。",
+            "summary": "空头衰减、资金试探、吸筹观察，综合评分 55 /100。",
             "driver": "成交量变化",
             "driver_stars": "★★★★★",
             "driver_direction": "支持",
@@ -4468,12 +4445,12 @@
               "OI增加"
             ],
             "changed": false,
-            "composite": 58
+            "composite": 55
           },
           {
             "date": "2026-06-25",
             "phase": "吸筹观察",
-            "summary": "资金试探、吸筹观察，综合评分 60 /100。",
+            "summary": "资金试探、吸筹观察，综合评分 58 /100。",
             "driver": "成交量变化",
             "driver_stars": "★★★★☆",
             "driver_direction": "反对",
@@ -4482,12 +4459,12 @@
               "放量下跌"
             ],
             "changed": false,
-            "composite": 60
+            "composite": 58
           },
           {
             "date": "2026-07-02",
             "phase": "趋势延续",
-            "summary": "趋势转强，综合评分 65 /100。",
+            "summary": "趋势转强，综合评分 62 /100。",
             "driver": "多空比",
             "driver_stars": "★★★★☆",
             "driver_direction": "反对",
@@ -4497,12 +4474,12 @@
               "散户偏多"
             ],
             "changed": true,
-            "composite": 65
+            "composite": 62
           },
           {
             "date": "2026-07-03",
             "phase": "震荡",
-            "summary": "综合评分 53 /100。",
+            "summary": "综合评分 51 /100。",
             "driver": "合约活跃度",
             "driver_stars": "★★★★☆",
             "driver_direction": "支持",
@@ -4511,12 +4488,12 @@
               "Funding升高"
             ],
             "changed": true,
-            "composite": 53
+            "composite": 51
           },
           {
             "date": "2026-07-08",
             "phase": "震荡",
-            "summary": "综合评分 52 /100。",
+            "summary": "综合评分 49 /100。",
             "driver": "多空比",
             "driver_stars": "★★★★☆",
             "driver_direction": "反对",
@@ -4524,18 +4501,18 @@
               "Funding降低"
             ],
             "changed": false,
-            "composite": 52
+            "composite": 49
           },
           {
             "date": "2026-07-23",
             "phase": "等待确认",
-            "summary": "空头衰减，综合评分 58 /100。",
+            "summary": "空头衰减，综合评分 56 /100。",
             "driver": "杠杆健康",
             "driver_stars": "★★★★☆",
             "driver_direction": "支持",
             "new_tags": [],
             "changed": true,
-            "composite": 58
+            "composite": 56
           },
           {
             "date": "2026-09-29",
@@ -4555,7 +4532,7 @@
           {
             "date": "2026-06-25",
             "phase": "震荡",
-            "summary": "综合评分 58 /100。",
+            "summary": "综合评分 57 /100。",
             "driver": "杠杆健康",
             "driver_stars": "★★★★☆",
             "driver_direction": "支持",
@@ -4564,12 +4541,12 @@
               "OI平稳"
             ],
             "changed": false,
-            "composite": 58
+            "composite": 57
           },
           {
             "date": "2026-07-02",
             "phase": "趋势延续",
-            "summary": "趋势转强，综合评分 66 /100。",
+            "summary": "趋势转强，综合评分 65 /100。",
             "driver": "趋势健康",
             "driver_stars": "★★★★★",
             "driver_direction": "支持",
@@ -4578,12 +4555,12 @@
               "散户偏多"
             ],
             "changed": true,
-            "composite": 66
+            "composite": 65
           },
           {
             "date": "2026-07-03",
             "phase": "趋势延续",
-            "summary": "趋势转强，综合评分 68 /100。",
+            "summary": "趋势转强，综合评分 67 /100。",
             "driver": "趋势健康",
             "driver_stars": "★★★★★",
             "driver_direction": "支持",
@@ -4593,12 +4570,12 @@
               "ETH相对强势"
             ],
             "changed": false,
-            "composite": 68
+            "composite": 67
           },
           {
             "date": "2026-07-08",
             "phase": "等待确认",
-            "summary": "空头衰减，综合评分 50 /100。",
+            "summary": "空头衰减，综合评分 49 /100。",
             "driver": "多空比",
             "driver_stars": "★★★★★",
             "driver_direction": "反对",
@@ -4608,12 +4585,12 @@
               "空头衰减"
             ],
             "changed": true,
-            "composite": 50
+            "composite": 49
           },
           {
             "date": "2026-07-23",
             "phase": "等待确认",
-            "summary": "空头衰减，综合评分 58 /100。",
+            "summary": "空头衰减，综合评分 57 /100。",
             "driver": "多空比",
             "driver_stars": "★★★★☆",
             "driver_direction": "反对",
@@ -4621,7 +4598,7 @@
               "Funding降低"
             ],
             "changed": false,
-            "composite": 58
+            "composite": 57
           },
           {
             "date": "2026-09-29",
@@ -4699,7 +4676,7 @@
           {
             "date": "2026-07-08",
             "phase": "等待确认",
-            "summary": "杠杆释放、空头衰减，综合评分 44 /100。",
+            "summary": "杠杆释放、空头衰减，综合评分 43 /100。",
             "driver": "主动买卖盘(CVD)",
             "driver_stars": "★★★★★",
             "driver_direction": "反对",
@@ -4709,7 +4686,7 @@
               "OI暴减"
             ],
             "changed": true,
-            "composite": 44
+            "composite": 43
           },
           {
             "date": "2026-07-23",
@@ -4735,7 +4712,7 @@
               "吸筹观察"
             ],
             "changed": true,
-            "composite": 53
+            "composite": 52
           }
         ]
       }
@@ -4751,7 +4728,7 @@
           "summary": "综合评分 49 /100。",
           "biggest_change": "BTC 成交量变化 -39.84%，换手强度出现变化。",
           "scores": {
-            "valuation": 45,
+            "valuation": 43,
             "trend": 47,
             "whale_behavior": 51,
             "capital_quality": 28,
@@ -4894,17 +4871,17 @@
           "timestamp": "2026-10-29T04:57:19+08:00",
           "date": "2026-10-29",
           "phase": "下降趋势",
-          "summary": "杠杆释放，综合评分 52 /100。",
+          "summary": "杠杆释放，综合评分 51 /100。",
           "biggest_change": "ETH 成交量变化 -48.52%，换手强度出现变化。",
           "scores": {
-            "valuation": 57,
+            "valuation": 54,
             "trend": 29,
             "whale_behavior": 53,
             "capital_quality": 47,
             "leverage_health": 72,
             "retail_sentiment": 65,
             "tokenomics": 52,
-            "composite": 52
+            "composite": 51
           },
           "score_stars": {
             "valuation": "★★★☆☆",
@@ -5044,7 +5021,7 @@
           "summary": "综合评分 51 /100。",
           "biggest_change": "WLD 成交量变化 -67.53%，换手强度出现变化。",
           "scores": {
-            "valuation": 92,
+            "valuation": 91,
             "trend": 39,
             "whale_behavior": 45,
             "capital_quality": 29,
@@ -5184,16 +5161,16 @@
       },
       "conclusion": {
         "date": "2026-10-29",
-        "headline": "ETH 成交量变化 -48.52%，换手强度出现变化。",
-        "summary": "BTC：震荡，综合评分 49 /100。；ETH：下降趋势，杠杆释放，综合评分 52 /100。；WLD：震荡，综合评分 51 /100。",
-        "focus_asset": "ETH"
+        "headline": "BTC 成交量变化 -39.84%，换手强度出现变化。",
+        "summary": "BTC：震荡，综合评分 49 /100。；ETH：下降趋势，杠杆释放，综合评分 51 /100。；WLD：震荡，综合评分 51 /100。",
+        "focus_asset": "BTC"
       },
       "evolution": {
         "BTC": [
           {
             "date": "2026-06-25",
             "phase": "吸筹观察",
-            "summary": "资金试探、吸筹观察，综合评分 60 /100。",
+            "summary": "资金试探、吸筹观察，综合评分 58 /100。",
             "driver": "成交量变化",
             "driver_stars": "★★★★☆",
             "driver_direction": "反对",
@@ -5202,12 +5179,12 @@
               "放量下跌"
             ],
             "changed": false,
-            "composite": 60
+            "composite": 58
           },
           {
             "date": "2026-07-02",
             "phase": "趋势延续",
-            "summary": "趋势转强，综合评分 65 /100。",
+            "summary": "趋势转强，综合评分 62 /100。",
             "driver": "多空比",
             "driver_stars": "★★★★☆",
             "driver_direction": "反对",
@@ -5217,12 +5194,12 @@
               "散户偏多"
             ],
             "changed": true,
-            "composite": 65
+            "composite": 62
           },
           {
             "date": "2026-07-03",
             "phase": "震荡",
-            "summary": "综合评分 53 /100。",
+            "summary": "综合评分 51 /100。",
             "driver": "合约活跃度",
             "driver_stars": "★★★★☆",
             "driver_direction": "支持",
@@ -5231,12 +5208,12 @@
               "Funding升高"
             ],
             "changed": true,
-            "composite": 53
+            "composite": 51
           },
           {
             "date": "2026-07-08",
             "phase": "震荡",
-            "summary": "综合评分 52 /100。",
+            "summary": "综合评分 49 /100。",
             "driver": "多空比",
             "driver_stars": "★★★★☆",
             "driver_direction": "反对",
@@ -5244,18 +5221,18 @@
               "Funding降低"
             ],
             "changed": false,
-            "composite": 52
+            "composite": 49
           },
           {
             "date": "2026-07-23",
             "phase": "等待确认",
-            "summary": "空头衰减，综合评分 58 /100。",
+            "summary": "空头衰减，综合评分 56 /100。",
             "driver": "杠杆健康",
             "driver_stars": "★★★★☆",
             "driver_direction": "支持",
             "new_tags": [],
             "changed": true,
-            "composite": 58
+            "composite": 56
           },
           {
             "date": "2026-09-29",
@@ -5286,7 +5263,7 @@
           {
             "date": "2026-06-25",
             "phase": "震荡",
-            "summary": "综合评分 58 /100。",
+            "summary": "综合评分 57 /100。",
             "driver": "杠杆健康",
             "driver_stars": "★★★★☆",
             "driver_direction": "支持",
@@ -5295,12 +5272,12 @@
               "OI平稳"
             ],
             "changed": false,
-            "composite": 58
+            "composite": 57
           },
           {
             "date": "2026-07-02",
             "phase": "趋势延续",
-            "summary": "趋势转强，综合评分 66 /100。",
+            "summary": "趋势转强，综合评分 65 /100。",
             "driver": "趋势健康",
             "driver_stars": "★★★★★",
             "driver_direction": "支持",
@@ -5309,12 +5286,12 @@
               "散户偏多"
             ],
             "changed": true,
-            "composite": 66
+            "composite": 65
           },
           {
             "date": "2026-07-03",
             "phase": "趋势延续",
-            "summary": "趋势转强，综合评分 68 /100。",
+            "summary": "趋势转强，综合评分 67 /100。",
             "driver": "趋势健康",
             "driver_stars": "★★★★★",
             "driver_direction": "支持",
@@ -5324,12 +5301,12 @@
               "ETH相对强势"
             ],
             "changed": false,
-            "composite": 68
+            "composite": 67
           },
           {
             "date": "2026-07-08",
             "phase": "等待确认",
-            "summary": "空头衰减，综合评分 50 /100。",
+            "summary": "空头衰减，综合评分 49 /100。",
             "driver": "多空比",
             "driver_stars": "★★★★★",
             "driver_direction": "反对",
@@ -5339,12 +5316,12 @@
               "空头衰减"
             ],
             "changed": true,
-            "composite": 50
+            "composite": 49
           },
           {
             "date": "2026-07-23",
             "phase": "等待确认",
-            "summary": "空头衰减，综合评分 58 /100。",
+            "summary": "空头衰减，综合评分 57 /100。",
             "driver": "多空比",
             "driver_stars": "★★★★☆",
             "driver_direction": "反对",
@@ -5352,7 +5329,7 @@
               "Funding降低"
             ],
             "changed": false,
-            "composite": 58
+            "composite": 57
           },
           {
             "date": "2026-09-29",
@@ -5372,7 +5349,7 @@
           {
             "date": "2026-10-29",
             "phase": "下降趋势",
-            "summary": "杠杆释放，综合评分 52 /100。",
+            "summary": "杠杆释放，综合评分 51 /100。",
             "driver": "成交量变化",
             "driver_stars": "★★★★★",
             "driver_direction": "支持",
@@ -5381,7 +5358,7 @@
               "杠杆释放"
             ],
             "changed": true,
-            "composite": 52
+            "composite": 51
           }
         ],
         "WLD": [
@@ -5429,7 +5406,7 @@
           {
             "date": "2026-07-08",
             "phase": "等待确认",
-            "summary": "杠杆释放、空头衰减，综合评分 44 /100。",
+            "summary": "杠杆释放、空头衰减，综合评分 43 /100。",
             "driver": "主动买卖盘(CVD)",
             "driver_stars": "★★★★★",
             "driver_direction": "反对",
@@ -5439,7 +5416,7 @@
               "OI暴减"
             ],
             "changed": true,
-            "composite": 44
+            "composite": 43
           },
           {
             "date": "2026-07-23",
@@ -5465,7 +5442,7 @@
               "吸筹观察"
             ],
             "changed": true,
-            "composite": 53
+            "composite": 52
           },
           {
             "date": "2026-10-29",
@@ -5491,20 +5468,20 @@
           "timestamp": "2026-11-14T05:54:44+08:00",
           "date": "2026-11-14",
           "phase": "下降趋势",
-          "summary": "杠杆释放，综合评分 40 /100。",
+          "summary": "杠杆释放，综合评分 38 /100。",
           "biggest_change": "BTC 成交量变化 88.64%，换手强度出现变化。",
           "scores": {
-            "valuation": 77,
+            "valuation": 62,
             "trend": 1,
             "whale_behavior": 20,
             "capital_quality": 29,
             "leverage_health": 71,
             "retail_sentiment": 65,
             "tokenomics": 52,
-            "composite": 40
+            "composite": 38
           },
           "score_stars": {
-            "valuation": "★★★★☆",
+            "valuation": "★★★☆☆",
             "trend": "★☆☆☆☆",
             "whale_behavior": "★☆☆☆☆",
             "capital_quality": "★☆☆☆☆",
@@ -5642,17 +5619,17 @@
           "timestamp": "2026-11-14T05:54:48+08:00",
           "date": "2026-11-14",
           "phase": "下降趋势",
-          "summary": "杠杆释放，综合评分 39 /100。",
+          "summary": "杠杆释放，综合评分 38 /100。",
           "biggest_change": "ETH 成交量变化 77.23%，换手强度出现变化。",
           "scores": {
-            "valuation": 80,
+            "valuation": 73,
             "trend": 0,
             "whale_behavior": 18,
             "capital_quality": 27,
             "leverage_health": 65,
             "retail_sentiment": 65,
             "tokenomics": 52,
-            "composite": 39
+            "composite": 38
           },
           "score_stars": {
             "valuation": "★★★★☆",
@@ -5793,17 +5770,17 @@
           "timestamp": "2026-11-14T05:54:51+08:00",
           "date": "2026-11-14",
           "phase": "等待确认",
-          "summary": "杠杆释放、空头衰减，综合评分 39 /100。",
+          "summary": "杠杆释放、空头衰减，综合评分 38 /100。",
           "biggest_change": "WLD 成交量变化 -50.89%，换手强度出现变化。",
           "scores": {
-            "valuation": 95,
+            "valuation": 93,
             "trend": 0,
             "whale_behavior": 18,
             "capital_quality": 29,
             "leverage_health": 54,
             "retail_sentiment": 71,
             "tokenomics": 44,
-            "composite": 39
+            "composite": 38
           },
           "score_stars": {
             "valuation": "★★★★★",
@@ -5944,16 +5921,16 @@
       },
       "conclusion": {
         "date": "2026-11-14",
-        "headline": "ETH 成交量变化 77.23%，换手强度出现变化。",
-        "summary": "BTC：下降趋势，杠杆释放，综合评分 40 /100。；ETH：下降趋势，杠杆释放，综合评分 39 /100。；WLD：等待确认，杠杆释放、空头衰减，综合评分 39 /100。",
-        "focus_asset": "ETH"
+        "headline": "BTC 成交量变化 88.64%，换手强度出现变化。",
+        "summary": "BTC：下降趋势，杠杆释放，综合评分 38 /100。；ETH：下降趋势，杠杆释放，综合评分 38 /100。；WLD：等待确认，杠杆释放、空头衰减，综合评分 38 /100。",
+        "focus_asset": "BTC"
       },
       "evolution": {
         "BTC": [
           {
             "date": "2026-07-02",
             "phase": "趋势延续",
-            "summary": "趋势转强，综合评分 65 /100。",
+            "summary": "趋势转强，综合评分 62 /100。",
             "driver": "多空比",
             "driver_stars": "★★★★☆",
             "driver_direction": "反对",
@@ -5963,12 +5940,12 @@
               "散户偏多"
             ],
             "changed": true,
-            "composite": 65
+            "composite": 62
           },
           {
             "date": "2026-07-03",
             "phase": "震荡",
-            "summary": "综合评分 53 /100。",
+            "summary": "综合评分 51 /100。",
             "driver": "合约活跃度",
             "driver_stars": "★★★★☆",
             "driver_direction": "支持",
@@ -5977,12 +5954,12 @@
               "Funding升高"
             ],
             "changed": true,
-            "composite": 53
+            "composite": 51
           },
           {
             "date": "2026-07-08",
             "phase": "震荡",
-            "summary": "综合评分 52 /100。",
+            "summary": "综合评分 49 /100。",
             "driver": "多空比",
             "driver_stars": "★★★★☆",
             "driver_direction": "反对",
@@ -5990,18 +5967,18 @@
               "Funding降低"
             ],
             "changed": false,
-            "composite": 52
+            "composite": 49
           },
           {
             "date": "2026-07-23",
             "phase": "等待确认",
-            "summary": "空头衰减，综合评分 58 /100。",
+            "summary": "空头衰减，综合评分 56 /100。",
             "driver": "杠杆健康",
             "driver_stars": "★★★★☆",
             "driver_direction": "支持",
             "new_tags": [],
             "changed": true,
-            "composite": 58
+            "composite": 56
           },
           {
             "date": "2026-09-29",
@@ -6030,7 +6007,7 @@
           {
             "date": "2026-11-14",
             "phase": "下降趋势",
-            "summary": "杠杆释放，综合评分 40 /100。",
+            "summary": "杠杆释放，综合评分 38 /100。",
             "driver": "成交量变化",
             "driver_stars": "★★★★★",
             "driver_direction": "反对",
@@ -6039,14 +6016,14 @@
               "杠杆释放"
             ],
             "changed": true,
-            "composite": 40
+            "composite": 38
           }
         ],
         "ETH": [
           {
             "date": "2026-07-02",
             "phase": "趋势延续",
-            "summary": "趋势转强，综合评分 66 /100。",
+            "summary": "趋势转强，综合评分 65 /100。",
             "driver": "趋势健康",
             "driver_stars": "★★★★★",
             "driver_direction": "支持",
@@ -6055,12 +6032,12 @@
               "散户偏多"
             ],
             "changed": true,
-            "composite": 66
+            "composite": 65
           },
           {
             "date": "2026-07-03",
             "phase": "趋势延续",
-            "summary": "趋势转强，综合评分 68 /100。",
+            "summary": "趋势转强，综合评分 67 /100。",
             "driver": "趋势健康",
             "driver_stars": "★★★★★",
             "driver_direction": "支持",
@@ -6070,12 +6047,12 @@
               "ETH相对强势"
             ],
             "changed": false,
-            "composite": 68
+            "composite": 67
           },
           {
             "date": "2026-07-08",
             "phase": "等待确认",
-            "summary": "空头衰减，综合评分 50 /100。",
+            "summary": "空头衰减，综合评分 49 /100。",
             "driver": "多空比",
             "driver_stars": "★★★★★",
             "driver_direction": "反对",
@@ -6085,12 +6062,12 @@
               "空头衰减"
             ],
             "changed": true,
-            "composite": 50
+            "composite": 49
           },
           {
             "date": "2026-07-23",
             "phase": "等待确认",
-            "summary": "空头衰减，综合评分 58 /100。",
+            "summary": "空头衰减，综合评分 57 /100。",
             "driver": "多空比",
             "driver_stars": "★★★★☆",
             "driver_direction": "反对",
@@ -6098,7 +6075,7 @@
               "Funding降低"
             ],
             "changed": false,
-            "composite": 58
+            "composite": 57
           },
           {
             "date": "2026-09-29",
@@ -6118,7 +6095,7 @@
           {
             "date": "2026-10-29",
             "phase": "下降趋势",
-            "summary": "杠杆释放，综合评分 52 /100。",
+            "summary": "杠杆释放，综合评分 51 /100。",
             "driver": "成交量变化",
             "driver_stars": "★★★★★",
             "driver_direction": "支持",
@@ -6127,12 +6104,12 @@
               "杠杆释放"
             ],
             "changed": true,
-            "composite": 52
+            "composite": 51
           },
           {
             "date": "2026-11-14",
             "phase": "下降趋势",
-            "summary": "杠杆释放，综合评分 39 /100。",
+            "summary": "杠杆释放，综合评分 38 /100。",
             "driver": "成交量变化",
             "driver_stars": "★★★★★",
             "driver_direction": "反对",
@@ -6142,7 +6119,7 @@
               "合约成交放大"
             ],
             "changed": false,
-            "composite": 39
+            "composite": 38
           }
         ],
         "WLD": [
@@ -6175,7 +6152,7 @@
           {
             "date": "2026-07-08",
             "phase": "等待确认",
-            "summary": "杠杆释放、空头衰减，综合评分 44 /100。",
+            "summary": "杠杆释放、空头衰减，综合评分 43 /100。",
             "driver": "主动买卖盘(CVD)",
             "driver_stars": "★★★★★",
             "driver_direction": "反对",
@@ -6185,7 +6162,7 @@
               "OI暴减"
             ],
             "changed": true,
-            "composite": 44
+            "composite": 43
           },
           {
             "date": "2026-07-23",
@@ -6211,7 +6188,7 @@
               "吸筹观察"
             ],
             "changed": true,
-            "composite": 53
+            "composite": 52
           },
           {
             "date": "2026-10-29",
@@ -6229,7 +6206,7 @@
           {
             "date": "2026-11-14",
             "phase": "等待确认",
-            "summary": "杠杆释放、空头衰减，综合评分 39 /100。",
+            "summary": "杠杆释放、空头衰减，综合评分 38 /100。",
             "driver": "主动买卖盘(CVD)",
             "driver_stars": "★★★★★",
             "driver_direction": "反对",
@@ -6238,7 +6215,744 @@
               "空头拥挤"
             ],
             "changed": true,
-            "composite": 39
+            "composite": 38
+          }
+        ]
+      }
+    },
+    "2026-12-07": {
+      "date": "2026-12-07",
+      "assets": {
+        "BTC": {
+          "asset": "BTC",
+          "timestamp": "2026-12-07T06:44:13+08:00",
+          "date": "2026-12-07",
+          "phase": "下降趋势",
+          "summary": "趋势转强、杠杆释放，综合评分 52 /100。",
+          "biggest_change": "BTC OI变化 -24.08%，新增仓位状态发生变化。",
+          "scores": {
+            "valuation": 95,
+            "trend": 16,
+            "whale_behavior": 48,
+            "capital_quality": 49,
+            "leverage_health": 62,
+            "retail_sentiment": 65,
+            "tokenomics": 52,
+            "composite": 52
+          },
+          "score_stars": {
+            "valuation": "★★★★★",
+            "trend": "★☆☆☆☆",
+            "whale_behavior": "★★☆☆☆",
+            "capital_quality": "★★☆☆☆",
+            "leverage_health": "★★★☆☆",
+            "retail_sentiment": "★★★☆☆",
+            "tokenomics": "★★★☆☆",
+            "composite": "★★★☆☆"
+          },
+          "tags": [
+            "趋势转强",
+            "OI减少",
+            "OI暴减",
+            "Funding降低",
+            "杠杆释放",
+            "散户偏多"
+          ],
+          "evidence": {
+            "trend": [
+              "24h涨跌幅: 5.414%。",
+              "相对上一条快照价格变化: -32.91%。",
+              "行为标签: 趋势转强。"
+            ],
+            "whale_behavior": [
+              "OI变化: -24.08%。",
+              "CVD相对上一条快照变化: 22.09K。",
+              "行为标签: OI减少、OI暴减。"
+            ],
+            "capital_quality": [
+              "24h成交量: 2.06B。",
+              "成交量相对上一条快照变化: 2.349%。",
+              "现货成交占总成交估算: 10.08%。"
+            ],
+            "leverage": [
+              "Funding Rate: 0.001742%。",
+              "Funding相对上一条快照变化: -0.005776pct。",
+              "强平总额缺失。",
+              "合约成交量相对上一条快照变化: -4.357%。",
+              "行为标签: OI减少、Funding降低、杠杆释放。"
+            ],
+            "retail": [
+              "多空比: 2.706。",
+              "行为标签: 散户偏多。"
+            ],
+            "tokenomics": [
+              "供应结构数据尚未接入，Tokenomics暂按中性处理。"
+            ],
+            "relative_strength": [
+              "缺少同日BTC/ETH参照或强弱差异不足，暂不输出相对强弱标签。"
+            ]
+          },
+          "confidence": {
+            "level": "中",
+            "support": [
+              "OI -24.08%，杠杆仓位明显释放。",
+              "Funding 0.001742%，费率未明显过热。",
+              "行为标签触发：杠杆释放。"
+            ],
+            "against": [
+              "多空比 2.706，散户偏多拥挤。"
+            ],
+            "conclusion": "等待确认"
+          },
+          "drivers": [
+            {
+              "name": "OI变化",
+              "weight": 5,
+              "stars": "★★★★★",
+              "direction": "支持",
+              "reason": "OI变化 -24.08%，当前阶段 下降趋势。"
+            },
+            {
+              "name": "多空比",
+              "weight": 5,
+              "stars": "★★★★★",
+              "direction": "反对",
+              "reason": "多空比 2.706。"
+            },
+            {
+              "name": "趋势健康",
+              "weight": 5,
+              "stars": "★★★★★",
+              "direction": "反对",
+              "reason": "趋势健康 16/100。"
+            },
+            {
+              "name": "杠杆健康",
+              "weight": 3,
+              "stars": "★★★☆☆",
+              "direction": "支持",
+              "reason": "杠杆健康 62/100。"
+            },
+            {
+              "name": "主动买卖盘(CVD)",
+              "weight": 2,
+              "stars": "★★☆☆☆",
+              "direction": "支持",
+              "reason": "CVD 7.70K。"
+            },
+            {
+              "name": "CVD变化",
+              "weight": 2,
+              "stars": "★★☆☆☆",
+              "direction": "支持",
+              "reason": "CVD相对上一条快照变化 22.09K。"
+            },
+            {
+              "name": "Funding",
+              "weight": 2,
+              "stars": "★★☆☆☆",
+              "direction": "支持",
+              "reason": "Funding 0.001742%，较上一条变化 -0.005776pct。"
+            }
+          ],
+          "raw_refs": {
+            "price": 45894.63,
+            "change_24h": 5.414,
+            "oi": 35718656483.5035,
+            "oi_delta": -24.0838,
+            "funding_rate": 0.00174161718,
+            "volume_24h": 2064133804.2134688,
+            "volume_delta": 2.349,
+            "cvd": 7697.726,
+            "cvd_delta": 22088.524,
+            "long_short_ratio": 2.7064
+          }
+        },
+        "ETH": {
+          "asset": "ETH",
+          "timestamp": "2026-12-07T06:44:15+08:00",
+          "date": "2026-12-07",
+          "phase": "下降趋势",
+          "summary": "趋势转强、杠杆释放，综合评分 56 /100。",
+          "biggest_change": "ETH 成交量变化 31.93%，换手强度出现变化。",
+          "scores": {
+            "valuation": 95,
+            "trend": 37,
+            "whale_behavior": 48,
+            "capital_quality": 49,
+            "leverage_health": 62,
+            "retail_sentiment": 65,
+            "tokenomics": 52,
+            "composite": 56
+          },
+          "score_stars": {
+            "valuation": "★★★★★",
+            "trend": "★★☆☆☆",
+            "whale_behavior": "★★☆☆☆",
+            "capital_quality": "★★☆☆☆",
+            "leverage_health": "★★★☆☆",
+            "retail_sentiment": "★★★☆☆",
+            "tokenomics": "★★★☆☆",
+            "composite": "★★★☆☆"
+          },
+          "tags": [
+            "趋势转强",
+            "OI减少",
+            "OI暴减",
+            "Funding降低",
+            "杠杆释放",
+            "散户偏多"
+          ],
+          "evidence": {
+            "trend": [
+              "24h涨跌幅: 7.14%。",
+              "相对上一条快照价格变化: -25.81%。",
+              "行为标签: 趋势转强。"
+            ],
+            "whale_behavior": [
+              "OI变化: -22.49%。",
+              "CVD相对上一条快照变化: 196.40K。",
+              "行为标签: OI减少、OI暴减。"
+            ],
+            "capital_quality": [
+              "24h成交量: 952.87M。",
+              "成交量相对上一条快照变化: 31.93%。",
+              "现货成交占总成交估算: 10.24%。"
+            ],
+            "leverage": [
+              "Funding Rate: -0.005132%。",
+              "Funding相对上一条快照变化: -0.006795pct。",
+              "强平总额缺失。",
+              "合约成交量相对上一条快照变化: -25.31%。",
+              "行为标签: OI减少、Funding降低、杠杆释放。"
+            ],
+            "retail": [
+              "多空比: 2.034。",
+              "行为标签: 散户偏多。"
+            ],
+            "tokenomics": [
+              "供应结构数据尚未接入，Tokenomics暂按中性处理。"
+            ],
+            "relative_strength": [
+              "缺少同日BTC/ETH参照或强弱差异不足，暂不输出相对强弱标签。"
+            ]
+          },
+          "confidence": {
+            "level": "中",
+            "support": [
+              "OI -22.49%，杠杆仓位明显释放。",
+              "合约成交量 -25.31%，杠杆活跃度下降。",
+              "Funding -0.005132%，费率未明显过热。",
+              "行为标签触发：杠杆释放。"
+            ],
+            "against": [
+              "成交量 31.93%，波动仍有放大迹象。",
+              "多空比 2.034，散户偏多拥挤。"
+            ],
+            "conclusion": "等待确认"
+          },
+          "drivers": [
+            {
+              "name": "OI变化",
+              "weight": 5,
+              "stars": "★★★★★",
+              "direction": "支持",
+              "reason": "OI变化 -22.49%，当前阶段 下降趋势。"
+            },
+            {
+              "name": "多空比",
+              "weight": 5,
+              "stars": "★★★★★",
+              "direction": "反对",
+              "reason": "多空比 2.034。"
+            },
+            {
+              "name": "成交量变化",
+              "weight": 4,
+              "stars": "★★★★☆",
+              "direction": "支持",
+              "reason": "成交量变化 31.93%。"
+            },
+            {
+              "name": "合约活跃度",
+              "weight": 3,
+              "stars": "★★★☆☆",
+              "direction": "支持",
+              "reason": "合约成交量变化 -25.31%。"
+            },
+            {
+              "name": "Funding",
+              "weight": 3,
+              "stars": "★★★☆☆",
+              "direction": "支持",
+              "reason": "Funding -0.005132%，较上一条变化 -0.006795pct。"
+            },
+            {
+              "name": "趋势健康",
+              "weight": 3,
+              "stars": "★★★☆☆",
+              "direction": "反对",
+              "reason": "趋势健康 37/100。"
+            },
+            {
+              "name": "杠杆健康",
+              "weight": 3,
+              "stars": "★★★☆☆",
+              "direction": "支持",
+              "reason": "杠杆健康 62/100。"
+            }
+          ],
+          "raw_refs": {
+            "price": 1431.85,
+            "change_24h": 7.14,
+            "oi": 18099108912.5212,
+            "oi_delta": -22.4862,
+            "funding_rate": -0.005132015957,
+            "volume_24h": 952867555.456717,
+            "volume_delta": 31.9305,
+            "cvd": 112066.638,
+            "cvd_delta": 196397.328,
+            "long_short_ratio": 2.034
+          }
+        },
+        "WLD": {
+          "asset": "WLD",
+          "timestamp": "2026-12-07T06:44:17+08:00",
+          "date": "2026-12-07",
+          "phase": "下降趋势",
+          "summary": "趋势转强，综合评分 42 /100。",
+          "biggest_change": "WLD OI变化 -29.92%，新增仓位状态发生变化。",
+          "scores": {
+            "valuation": 95,
+            "trend": 22,
+            "whale_behavior": 32,
+            "capital_quality": 30,
+            "leverage_health": 33,
+            "retail_sentiment": 72,
+            "tokenomics": 44,
+            "composite": 42
+          },
+          "score_stars": {
+            "valuation": "★★★★★",
+            "trend": "★☆☆☆☆",
+            "whale_behavior": "★★☆☆☆",
+            "capital_quality": "★★☆☆☆",
+            "leverage_health": "★★☆☆☆",
+            "retail_sentiment": "★★★★☆",
+            "tokenomics": "★★☆☆☆",
+            "composite": "★★☆☆☆"
+          },
+          "tags": [
+            "趋势转强",
+            "OI减少",
+            "OI暴减",
+            "Funding降低",
+            "空头拥挤"
+          ],
+          "evidence": {
+            "trend": [
+              "24h涨跌幅: 5.797%。",
+              "相对上一条快照价格变化: -30.69%。",
+              "行为标签: 趋势转强。"
+            ],
+            "whale_behavior": [
+              "OI变化: -29.92%。",
+              "CVD相对上一条快照变化: 16.88M。",
+              "行为标签: OI减少、OI暴减。"
+            ],
+            "capital_quality": [
+              "24h成交量: 11.26M。",
+              "成交量相对上一条快照变化: -15.14%。",
+              "现货成交占总成交估算: 12.22%。"
+            ],
+            "leverage": [
+              "Funding Rate: -0.0323%。",
+              "Funding相对上一条快照变化: -0.01969pct。",
+              "强平总额缺失。",
+              "合约成交量相对上一条快照变化: -26.27%。",
+              "行为标签: OI减少、Funding降低。"
+            ],
+            "retail": [
+              "多空比: 1.401。",
+              "未触发该组明确行为标签。"
+            ],
+            "tokenomics": [
+              "WLD供应/解锁数据尚未接入，Tokenomics暂按中性偏谨慎处理。"
+            ],
+            "relative_strength": [
+              "缺少同日BTC/ETH参照或强弱差异不足，暂不输出相对强弱标签。"
+            ]
+          },
+          "confidence": {
+            "level": "低",
+            "support": [
+              "OI -29.92%，杠杆仓位明显释放。",
+              "合约成交量 -26.27%，杠杆活跃度下降。",
+              "CVD变化 16.88M，主动卖压有缓和迹象。"
+            ],
+            "against": [
+              "Funding -0.0323%，空头拥挤但方向仍激烈。",
+              "CVD -3.57M，主动卖仍明显。",
+              "主力行为评分 32/100，持续吸筹未确认。",
+              "资金质量评分 30/100，资金流入质量偏弱。"
+            ],
+            "conclusion": "证据不足"
+          },
+          "drivers": [
+            {
+              "name": "CVD变化",
+              "weight": 5,
+              "stars": "★★★★★",
+              "direction": "支持",
+              "reason": "CVD相对上一条快照变化 16.88M。"
+            },
+            {
+              "name": "OI变化",
+              "weight": 5,
+              "stars": "★★★★★",
+              "direction": "支持",
+              "reason": "OI变化 -29.92%，当前阶段 下降趋势。"
+            },
+            {
+              "name": "Funding",
+              "weight": 5,
+              "stars": "★★★★★",
+              "direction": "反对",
+              "reason": "Funding -0.0323%，较上一条变化 -0.01969pct。"
+            },
+            {
+              "name": "资金质量",
+              "weight": 4,
+              "stars": "★★★★☆",
+              "direction": "反对",
+              "reason": "资金质量 30/100。"
+            },
+            {
+              "name": "趋势健康",
+              "weight": 4,
+              "stars": "★★★★☆",
+              "direction": "反对",
+              "reason": "趋势健康 22/100。"
+            },
+            {
+              "name": "合约活跃度",
+              "weight": 3,
+              "stars": "★★★☆☆",
+              "direction": "支持",
+              "reason": "合约成交量变化 -26.27%。"
+            },
+            {
+              "name": "多空比",
+              "weight": 3,
+              "stars": "★★★☆☆",
+              "direction": "反对",
+              "reason": "多空比 1.401。"
+            }
+          ],
+          "raw_refs": {
+            "price": 0.2044,
+            "change_24h": 5.797,
+            "oi": 192339095.0344,
+            "oi_delta": -29.9171,
+            "funding_rate": -0.032299788216,
+            "volume_24h": 11258098.18149,
+            "volume_delta": -15.1377,
+            "cvd": -3572874.0,
+            "cvd_delta": 16875873.0,
+            "long_short_ratio": 1.4015
+          }
+        }
+      },
+      "conclusion": {
+        "date": "2026-12-07",
+        "headline": "WLD OI变化 -29.92%，新增仓位状态发生变化。",
+        "summary": "BTC：下降趋势，趋势转强、杠杆释放，综合评分 52 /100。；ETH：下降趋势，趋势转强、杠杆释放，综合评分 56 /100。；WLD：下降趋势，趋势转强，综合评分 42 /100。",
+        "focus_asset": "WLD"
+      },
+      "evolution": {
+        "BTC": [
+          {
+            "date": "2026-07-03",
+            "phase": "震荡",
+            "summary": "综合评分 51 /100。",
+            "driver": "合约活跃度",
+            "driver_stars": "★★★★☆",
+            "driver_direction": "支持",
+            "new_tags": [
+              "OI减少",
+              "Funding升高"
+            ],
+            "changed": true,
+            "composite": 51
+          },
+          {
+            "date": "2026-07-08",
+            "phase": "震荡",
+            "summary": "综合评分 49 /100。",
+            "driver": "多空比",
+            "driver_stars": "★★★★☆",
+            "driver_direction": "反对",
+            "new_tags": [
+              "Funding降低"
+            ],
+            "changed": false,
+            "composite": 49
+          },
+          {
+            "date": "2026-07-23",
+            "phase": "等待确认",
+            "summary": "空头衰减，综合评分 56 /100。",
+            "driver": "杠杆健康",
+            "driver_stars": "★★★★☆",
+            "driver_direction": "支持",
+            "new_tags": [],
+            "changed": true,
+            "composite": 56
+          },
+          {
+            "date": "2026-09-29",
+            "phase": "趋势延续",
+            "summary": "资金试探、吸筹观察，综合评分 59 /100。",
+            "driver": "成交量变化",
+            "driver_stars": "★★★★★",
+            "driver_direction": "反对",
+            "new_tags": [
+              "合约成交放大"
+            ],
+            "changed": true,
+            "composite": 59
+          },
+          {
+            "date": "2026-10-29",
+            "phase": "震荡",
+            "summary": "综合评分 49 /100。",
+            "driver": "多空比",
+            "driver_stars": "★★★★★",
+            "driver_direction": "反对",
+            "new_tags": [],
+            "changed": true,
+            "composite": 49
+          },
+          {
+            "date": "2026-11-14",
+            "phase": "下降趋势",
+            "summary": "杠杆释放，综合评分 38 /100。",
+            "driver": "成交量变化",
+            "driver_stars": "★★★★★",
+            "driver_direction": "反对",
+            "new_tags": [
+              "OI暴减",
+              "杠杆释放"
+            ],
+            "changed": true,
+            "composite": 38
+          },
+          {
+            "date": "2026-12-07",
+            "phase": "下降趋势",
+            "summary": "趋势转强、杠杆释放，综合评分 52 /100。",
+            "driver": "OI变化",
+            "driver_stars": "★★★★★",
+            "driver_direction": "支持",
+            "new_tags": [],
+            "changed": false,
+            "composite": 52
+          }
+        ],
+        "ETH": [
+          {
+            "date": "2026-07-03",
+            "phase": "趋势延续",
+            "summary": "趋势转强，综合评分 67 /100。",
+            "driver": "趋势健康",
+            "driver_stars": "★★★★★",
+            "driver_direction": "支持",
+            "new_tags": [
+              "OI增加",
+              "Funding升高",
+              "ETH相对强势"
+            ],
+            "changed": false,
+            "composite": 67
+          },
+          {
+            "date": "2026-07-08",
+            "phase": "等待确认",
+            "summary": "空头衰减，综合评分 49 /100。",
+            "driver": "多空比",
+            "driver_stars": "★★★★★",
+            "driver_direction": "反对",
+            "new_tags": [
+              "趋势延续",
+              "OI减少",
+              "空头衰减"
+            ],
+            "changed": true,
+            "composite": 49
+          },
+          {
+            "date": "2026-07-23",
+            "phase": "等待确认",
+            "summary": "空头衰减，综合评分 57 /100。",
+            "driver": "多空比",
+            "driver_stars": "★★★★☆",
+            "driver_direction": "反对",
+            "new_tags": [
+              "Funding降低"
+            ],
+            "changed": false,
+            "composite": 57
+          },
+          {
+            "date": "2026-09-29",
+            "phase": "趋势延续",
+            "summary": "资金试探、吸筹观察，综合评分 58 /100。",
+            "driver": "成交量变化",
+            "driver_stars": "★★★★★",
+            "driver_direction": "反对",
+            "new_tags": [
+              "换手充分",
+              "OI暴增",
+              "资金试探"
+            ],
+            "changed": true,
+            "composite": 58
+          },
+          {
+            "date": "2026-10-29",
+            "phase": "下降趋势",
+            "summary": "杠杆释放，综合评分 51 /100。",
+            "driver": "成交量变化",
+            "driver_stars": "★★★★★",
+            "driver_direction": "支持",
+            "new_tags": [
+              "成交衰减",
+              "杠杆释放"
+            ],
+            "changed": true,
+            "composite": 51
+          },
+          {
+            "date": "2026-11-14",
+            "phase": "下降趋势",
+            "summary": "杠杆释放，综合评分 38 /100。",
+            "driver": "成交量变化",
+            "driver_stars": "★★★★★",
+            "driver_direction": "反对",
+            "new_tags": [
+              "放量下跌",
+              "OI暴减",
+              "合约成交放大"
+            ],
+            "changed": false,
+            "composite": 38
+          },
+          {
+            "date": "2026-12-07",
+            "phase": "下降趋势",
+            "summary": "趋势转强、杠杆释放，综合评分 56 /100。",
+            "driver": "OI变化",
+            "driver_stars": "★★★★★",
+            "driver_direction": "支持",
+            "new_tags": [],
+            "changed": false,
+            "composite": 56
+          }
+        ],
+        "WLD": [
+          {
+            "date": "2026-07-03",
+            "phase": "趋势延续",
+            "summary": "趋势转强，综合评分 66 /100。",
+            "driver": "CVD变化",
+            "driver_stars": "★★★★★",
+            "driver_direction": "支持",
+            "new_tags": [
+              "趋势转强",
+              "加速上涨",
+              "OI增加"
+            ],
+            "changed": true,
+            "composite": 66
+          },
+          {
+            "date": "2026-07-08",
+            "phase": "等待确认",
+            "summary": "杠杆释放、空头衰减，综合评分 43 /100。",
+            "driver": "主动买卖盘(CVD)",
+            "driver_stars": "★★★★★",
+            "driver_direction": "反对",
+            "new_tags": [
+              "成交衰减",
+              "OI减少",
+              "OI暴减"
+            ],
+            "changed": true,
+            "composite": 43
+          },
+          {
+            "date": "2026-07-23",
+            "phase": "震荡",
+            "summary": "综合评分 52 /100。",
+            "driver": "资金质量",
+            "driver_stars": "★★★★☆",
+            "driver_direction": "反对",
+            "new_tags": [],
+            "changed": true,
+            "composite": 52
+          },
+          {
+            "date": "2026-09-29",
+            "phase": "下降趋势",
+            "summary": "资金试探、吸筹观察，但趋势转弱、加速下跌仍需验证。",
+            "driver": "主动买卖盘(CVD)",
+            "driver_stars": "★★★★★",
+            "driver_direction": "反对",
+            "new_tags": [
+              "放量下跌",
+              "资金试探",
+              "吸筹观察"
+            ],
+            "changed": true,
+            "composite": 52
+          },
+          {
+            "date": "2026-10-29",
+            "phase": "震荡",
+            "summary": "综合评分 51 /100。",
+            "driver": "CVD变化",
+            "driver_stars": "★★★★★",
+            "driver_direction": "支持",
+            "new_tags": [
+              "Funding升高"
+            ],
+            "changed": true,
+            "composite": 51
+          },
+          {
+            "date": "2026-11-14",
+            "phase": "等待确认",
+            "summary": "杠杆释放、空头衰减，综合评分 38 /100。",
+            "driver": "主动买卖盘(CVD)",
+            "driver_stars": "★★★★★",
+            "driver_direction": "反对",
+            "new_tags": [
+              "趋势延续",
+              "空头拥挤"
+            ],
+            "changed": true,
+            "composite": 38
+          },
+          {
+            "date": "2026-12-07",
+            "phase": "下降趋势",
+            "summary": "趋势转强，综合评分 42 /100。",
+            "driver": "CVD变化",
+            "driver_stars": "★★★★★",
+            "driver_direction": "支持",
+            "new_tags": [],
+            "changed": true,
+            "composite": 42
           }
         ]
       }
@@ -6248,69 +6962,69 @@
     "BTC": [
       {
         "date": "2026-06-23",
-        "valuation": 93,
+        "valuation": 71,
         "trend": 31,
         "whale_behavior": 76,
         "capital_quality": 50,
         "leverage_health": 54,
         "retail_sentiment": 55,
         "tokenomics": 52,
-        "composite": 58
+        "composite": 55
       },
       {
         "date": "2026-06-25",
-        "valuation": 94,
+        "valuation": 72,
         "trend": 43,
         "whale_behavior": 64,
         "capital_quality": 50,
         "leverage_health": 72,
         "retail_sentiment": 55,
         "tokenomics": 52,
-        "composite": 60
+        "composite": 58
       },
       {
         "date": "2026-07-02",
-        "valuation": 95,
+        "valuation": 72,
         "trend": 81,
         "whale_behavior": 53,
         "capital_quality": 48,
         "leverage_health": 67,
         "retail_sentiment": 65,
         "tokenomics": 52,
-        "composite": 65
+        "composite": 62
       },
       {
         "date": "2026-07-03",
-        "valuation": 94,
+        "valuation": 71,
         "trend": 56,
         "whale_behavior": 32,
         "capital_quality": 29,
         "leverage_health": 66,
         "retail_sentiment": 65,
         "tokenomics": 52,
-        "composite": 53
+        "composite": 51
       },
       {
         "date": "2026-07-08",
-        "valuation": 94,
+        "valuation": 71,
         "trend": 43,
         "whale_behavior": 33,
         "capital_quality": 29,
         "leverage_health": 69,
         "retail_sentiment": 65,
         "tokenomics": 52,
-        "composite": 52
+        "composite": 49
       },
       {
         "date": "2026-07-23",
-        "valuation": 83,
+        "valuation": 65,
         "trend": 48,
         "whale_behavior": 53,
         "capital_quality": 50,
         "leverage_health": 71,
         "retail_sentiment": 63,
         "tokenomics": 52,
-        "composite": 58
+        "composite": 56
       },
       {
         "date": "2026-09-29",
@@ -6325,7 +7039,7 @@
       },
       {
         "date": "2026-10-29",
-        "valuation": 45,
+        "valuation": 43,
         "trend": 47,
         "whale_behavior": 51,
         "capital_quality": 28,
@@ -6336,71 +7050,82 @@
       },
       {
         "date": "2026-11-14",
-        "valuation": 77,
+        "valuation": 62,
         "trend": 1,
         "whale_behavior": 20,
         "capital_quality": 29,
         "leverage_health": 71,
         "retail_sentiment": 65,
         "tokenomics": 52,
-        "composite": 40
+        "composite": 38
+      },
+      {
+        "date": "2026-12-07",
+        "valuation": 95,
+        "trend": 16,
+        "whale_behavior": 48,
+        "capital_quality": 49,
+        "leverage_health": 62,
+        "retail_sentiment": 65,
+        "tokenomics": 52,
+        "composite": 52
       }
     ],
     "ETH": [
       {
         "date": "2026-06-25",
-        "valuation": 95,
+        "valuation": 85,
         "trend": 46,
         "whale_behavior": 50,
         "capital_quality": 50,
         "leverage_health": 72,
         "retail_sentiment": 55,
         "tokenomics": 52,
-        "composite": 58
+        "composite": 57
       },
       {
         "date": "2026-07-02",
-        "valuation": 95,
+        "valuation": 85,
         "trend": 84,
         "whale_behavior": 53,
         "capital_quality": 47,
         "leverage_health": 69,
         "retail_sentiment": 65,
         "tokenomics": 52,
-        "composite": 66
+        "composite": 65
       },
       {
         "date": "2026-07-03",
-        "valuation": 90,
+        "valuation": 81,
         "trend": 94,
         "whale_behavior": 61,
         "capital_quality": 47,
         "leverage_health": 66,
         "retail_sentiment": 65,
         "tokenomics": 52,
-        "composite": 68
+        "composite": 67
       },
       {
         "date": "2026-07-08",
-        "valuation": 91,
+        "valuation": 82,
         "trend": 41,
         "whale_behavior": 32,
         "capital_quality": 27,
         "leverage_health": 67,
         "retail_sentiment": 65,
         "tokenomics": 52,
-        "composite": 50
+        "composite": 49
       },
       {
         "date": "2026-07-23",
-        "valuation": 80,
+        "valuation": 73,
         "trend": 50,
         "whale_behavior": 51,
         "capital_quality": 47,
         "leverage_health": 72,
         "retail_sentiment": 65,
         "tokenomics": 52,
-        "composite": 58
+        "composite": 57
       },
       {
         "date": "2026-09-29",
@@ -6415,31 +7140,42 @@
       },
       {
         "date": "2026-10-29",
-        "valuation": 57,
+        "valuation": 54,
         "trend": 29,
         "whale_behavior": 53,
         "capital_quality": 47,
         "leverage_health": 72,
         "retail_sentiment": 65,
         "tokenomics": 52,
-        "composite": 52
+        "composite": 51
       },
       {
         "date": "2026-11-14",
-        "valuation": 80,
+        "valuation": 73,
         "trend": 0,
         "whale_behavior": 18,
         "capital_quality": 27,
         "leverage_health": 65,
         "retail_sentiment": 65,
         "tokenomics": 52,
-        "composite": 39
+        "composite": 38
+      },
+      {
+        "date": "2026-12-07",
+        "valuation": 95,
+        "trend": 37,
+        "whale_behavior": 48,
+        "capital_quality": 49,
+        "leverage_health": 62,
+        "retail_sentiment": 65,
+        "tokenomics": 52,
+        "composite": 56
       }
     ],
     "WLD": [
       {
         "date": "2026-06-23",
-        "valuation": 90,
+        "valuation": 89,
         "trend": 0,
         "whale_behavior": 50,
         "capital_quality": 50,
@@ -6450,7 +7186,7 @@
       },
       {
         "date": "2026-06-25",
-        "valuation": 91,
+        "valuation": 89,
         "trend": 28,
         "whale_behavior": 51,
         "capital_quality": 50,
@@ -6461,7 +7197,7 @@
       },
       {
         "date": "2026-07-02",
-        "valuation": 93,
+        "valuation": 92,
         "trend": 41,
         "whale_behavior": 36,
         "capital_quality": 31,
@@ -6472,7 +7208,7 @@
       },
       {
         "date": "2026-07-03",
-        "valuation": 93,
+        "valuation": 91,
         "trend": 100,
         "whale_behavior": 68,
         "capital_quality": 31,
@@ -6483,18 +7219,18 @@
       },
       {
         "date": "2026-07-08",
-        "valuation": 93,
+        "valuation": 92,
         "trend": 25,
         "whale_behavior": 18,
         "capital_quality": 29,
         "leverage_health": 69,
         "retail_sentiment": 52,
         "tokenomics": 44,
-        "composite": 44
+        "composite": 43
       },
       {
         "date": "2026-07-23",
-        "valuation": 93,
+        "valuation": 92,
         "trend": 52,
         "whale_behavior": 33,
         "capital_quality": 29,
@@ -6505,18 +7241,18 @@
       },
       {
         "date": "2026-09-29",
-        "valuation": 92,
+        "valuation": 90,
         "trend": 38,
         "whale_behavior": 62,
         "capital_quality": 31,
         "leverage_health": 52,
         "retail_sentiment": 65,
         "tokenomics": 44,
-        "composite": 53
+        "composite": 52
       },
       {
         "date": "2026-10-29",
-        "valuation": 92,
+        "valuation": 91,
         "trend": 39,
         "whale_behavior": 45,
         "capital_quality": 29,
@@ -6527,38 +7263,34 @@
       },
       {
         "date": "2026-11-14",
-        "valuation": 95,
+        "valuation": 93,
         "trend": 0,
         "whale_behavior": 18,
         "capital_quality": 29,
         "leverage_health": 54,
         "retail_sentiment": 71,
         "tokenomics": 44,
-        "composite": 39
+        "composite": 38
+      },
+      {
+        "date": "2026-12-07",
+        "valuation": 95,
+        "trend": 22,
+        "whale_behavior": 32,
+        "capital_quality": 30,
+        "leverage_health": 33,
+        "retail_sentiment": 72,
+        "tokenomics": 44,
+        "composite": 42
       }
     ]
   },
   "evolution": {
     "BTC": [
       {
-        "date": "2026-07-02",
-        "phase": "趋势延续",
-        "summary": "趋势转强，综合评分 65 /100。",
-        "driver": "多空比",
-        "driver_stars": "★★★★☆",
-        "driver_direction": "反对",
-        "new_tags": [
-          "趋势转强",
-          "OI平稳",
-          "散户偏多"
-        ],
-        "changed": true,
-        "composite": 65
-      },
-      {
         "date": "2026-07-03",
         "phase": "震荡",
-        "summary": "综合评分 53 /100。",
+        "summary": "综合评分 51 /100。",
         "driver": "合约活跃度",
         "driver_stars": "★★★★☆",
         "driver_direction": "支持",
@@ -6567,12 +7299,12 @@
           "Funding升高"
         ],
         "changed": true,
-        "composite": 53
+        "composite": 51
       },
       {
         "date": "2026-07-08",
         "phase": "震荡",
-        "summary": "综合评分 52 /100。",
+        "summary": "综合评分 49 /100。",
         "driver": "多空比",
         "driver_stars": "★★★★☆",
         "driver_direction": "反对",
@@ -6580,18 +7312,18 @@
           "Funding降低"
         ],
         "changed": false,
-        "composite": 52
+        "composite": 49
       },
       {
         "date": "2026-07-23",
         "phase": "等待确认",
-        "summary": "空头衰减，综合评分 58 /100。",
+        "summary": "空头衰减，综合评分 56 /100。",
         "driver": "杠杆健康",
         "driver_stars": "★★★★☆",
         "driver_direction": "支持",
         "new_tags": [],
         "changed": true,
-        "composite": 58
+        "composite": 56
       },
       {
         "date": "2026-09-29",
@@ -6620,7 +7352,7 @@
       {
         "date": "2026-11-14",
         "phase": "下降趋势",
-        "summary": "杠杆释放，综合评分 40 /100。",
+        "summary": "杠杆释放，综合评分 38 /100。",
         "driver": "成交量变化",
         "driver_stars": "★★★★★",
         "driver_direction": "反对",
@@ -6629,28 +7361,25 @@
           "杠杆释放"
         ],
         "changed": true,
-        "composite": 40
+        "composite": 38
+      },
+      {
+        "date": "2026-12-07",
+        "phase": "下降趋势",
+        "summary": "趋势转强、杠杆释放，综合评分 52 /100。",
+        "driver": "OI变化",
+        "driver_stars": "★★★★★",
+        "driver_direction": "支持",
+        "new_tags": [],
+        "changed": false,
+        "composite": 52
       }
     ],
     "ETH": [
       {
-        "date": "2026-07-02",
-        "phase": "趋势延续",
-        "summary": "趋势转强，综合评分 66 /100。",
-        "driver": "趋势健康",
-        "driver_stars": "★★★★★",
-        "driver_direction": "支持",
-        "new_tags": [
-          "趋势转强",
-          "散户偏多"
-        ],
-        "changed": true,
-        "composite": 66
-      },
-      {
         "date": "2026-07-03",
         "phase": "趋势延续",
-        "summary": "趋势转强，综合评分 68 /100。",
+        "summary": "趋势转强，综合评分 67 /100。",
         "driver": "趋势健康",
         "driver_stars": "★★★★★",
         "driver_direction": "支持",
@@ -6660,12 +7389,12 @@
           "ETH相对强势"
         ],
         "changed": false,
-        "composite": 68
+        "composite": 67
       },
       {
         "date": "2026-07-08",
         "phase": "等待确认",
-        "summary": "空头衰减，综合评分 50 /100。",
+        "summary": "空头衰减，综合评分 49 /100。",
         "driver": "多空比",
         "driver_stars": "★★★★★",
         "driver_direction": "反对",
@@ -6675,12 +7404,12 @@
           "空头衰减"
         ],
         "changed": true,
-        "composite": 50
+        "composite": 49
       },
       {
         "date": "2026-07-23",
         "phase": "等待确认",
-        "summary": "空头衰减，综合评分 58 /100。",
+        "summary": "空头衰减，综合评分 57 /100。",
         "driver": "多空比",
         "driver_stars": "★★★★☆",
         "driver_direction": "反对",
@@ -6688,7 +7417,7 @@
           "Funding降低"
         ],
         "changed": false,
-        "composite": 58
+        "composite": 57
       },
       {
         "date": "2026-09-29",
@@ -6708,7 +7437,7 @@
       {
         "date": "2026-10-29",
         "phase": "下降趋势",
-        "summary": "杠杆释放，综合评分 52 /100。",
+        "summary": "杠杆释放，综合评分 51 /100。",
         "driver": "成交量变化",
         "driver_stars": "★★★★★",
         "driver_direction": "支持",
@@ -6717,12 +7446,12 @@
           "杠杆释放"
         ],
         "changed": true,
-        "composite": 52
+        "composite": 51
       },
       {
         "date": "2026-11-14",
         "phase": "下降趋势",
-        "summary": "杠杆释放，综合评分 39 /100。",
+        "summary": "杠杆释放，综合评分 38 /100。",
         "driver": "成交量变化",
         "driver_stars": "★★★★★",
         "driver_direction": "反对",
@@ -6732,21 +7461,21 @@
           "合约成交放大"
         ],
         "changed": false,
-        "composite": 39
+        "composite": 38
+      },
+      {
+        "date": "2026-12-07",
+        "phase": "下降趋势",
+        "summary": "趋势转强、杠杆释放，综合评分 56 /100。",
+        "driver": "OI变化",
+        "driver_stars": "★★★★★",
+        "driver_direction": "支持",
+        "new_tags": [],
+        "changed": false,
+        "composite": 56
       }
     ],
     "WLD": [
-      {
-        "date": "2026-07-02",
-        "phase": "等待确认",
-        "summary": "空头衰减，但AI板块弱于BTC仍需验证。",
-        "driver": "主动买卖盘(CVD)",
-        "driver_stars": "★★★★★",
-        "driver_direction": "反对",
-        "new_tags": [],
-        "changed": false,
-        "composite": 50
-      },
       {
         "date": "2026-07-03",
         "phase": "趋势延续",
@@ -6765,7 +7494,7 @@
       {
         "date": "2026-07-08",
         "phase": "等待确认",
-        "summary": "杠杆释放、空头衰减，综合评分 44 /100。",
+        "summary": "杠杆释放、空头衰减，综合评分 43 /100。",
         "driver": "主动买卖盘(CVD)",
         "driver_stars": "★★★★★",
         "driver_direction": "反对",
@@ -6775,7 +7504,7 @@
           "OI暴减"
         ],
         "changed": true,
-        "composite": 44
+        "composite": 43
       },
       {
         "date": "2026-07-23",
@@ -6801,7 +7530,7 @@
           "吸筹观察"
         ],
         "changed": true,
-        "composite": 53
+        "composite": 52
       },
       {
         "date": "2026-10-29",
@@ -6819,7 +7548,7 @@
       {
         "date": "2026-11-14",
         "phase": "等待确认",
-        "summary": "杠杆释放、空头衰减，综合评分 39 /100。",
+        "summary": "杠杆释放、空头衰减，综合评分 38 /100。",
         "driver": "主动买卖盘(CVD)",
         "driver_stars": "★★★★★",
         "driver_direction": "反对",
@@ -6828,7 +7557,18 @@
           "空头拥挤"
         ],
         "changed": true,
-        "composite": 39
+        "composite": 38
+      },
+      {
+        "date": "2026-12-07",
+        "phase": "下降趋势",
+        "summary": "趋势转强，综合评分 42 /100。",
+        "driver": "CVD变化",
+        "driver_stars": "★★★★★",
+        "driver_direction": "支持",
+        "new_tags": [],
+        "changed": true,
+        "composite": 42
       }
     ]
   },
